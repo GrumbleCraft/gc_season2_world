@@ -1,29 +1,29 @@
 # Welcome to GrumbleCraft Season 2's official world download.
 
 ## Setup Instructions
-Download and unzip the Minecraft instance (world, mods, resourcepack included). Use your launcher to create a fabric 26.1.2 instance and then override that new instance with the contents of the unzipped gc_season2_world-main folder:
-https://github.com/GrumbleCraft/gc_season2_world/archive/refs/heads/main.zip
+1. Download and unzip the Minecraft instance (world, mods, resourcepack included). Download: https://github.com/GrumbleCraft/gc_season2_world/archive/refs/heads/main.zip
+2. Use your launcher to create a fabric 26.1.2 instance
+3. Move contents of "gc_season2_world-main" into your new instance's .minecraft folder.
 
 ### Or
 Download the world: https://drive.google.com/file/d/1m8gv-HQTWcYfoT-g_BBflSXK_uUNtu2T/view?usp=sharing
 
-Required mods (mods go in your .minecraft/mods folder):
+#### Required mods (mods go in your .minecraft/mods folder):
 - [fabric-api-0.155.3+26.1.2.jar](https://raw.githubusercontent.com/GrumbleCraft/gc_season2_world/refs/heads/main/mods/fabric-api-0.155.3+26.1.2.jar)
 - [ForgeConfigAPIPort-v26.1.5-mc26.1.x-Fabric.jar](https://raw.githubusercontent.com/GrumbleCraft/gc_season2_world/refs/heads/main/mods/ForgeConfigAPIPort-v26.1.5-mc26.1.x-Fabric.jar)
 - [StrawStatues-v26.1.0-mc26.1.x-Fabric.jar](https://raw.githubusercontent.com/GrumbleCraft/gc_season2_world/refs/heads/main/mods/StrawStatues-v26.1.0-mc26.1.x-Fabric.jar)
 - [puzzleslib-v26.1.16-mc26.1.x+fabric.jar](https://raw.githubusercontent.com/GrumbleCraft/gc_season2_world/refs/heads/main/mods/puzzleslib-v26.1.16-mc26.1.x+fabric.jar)
 
-Optional mods:
+#### Optional mods:
 - [voicechat-fabric-2.6.16+26.1.2.jar](https://raw.githubusercontent.com/GrumbleCraft/gc_season2_world/refs/heads/main/mods/voicechat-fabric-2.6.16+26.1.2.jar) (Custom Audio)
 - [audioplayer-fabric-2.2.0+26.1.2.jar](https://raw.githubusercontent.com/GrumbleCraft/gc_season2_world/refs/heads/main/mods/audioplayer-fabric-2.2.0+26.1.2.jar) (Custom Audio)
 - [armor_model_api-fabric-1.1.2+26.1.2.jar](https://raw.githubusercontent.com/GrumbleCraft/gc_season2_world/refs/heads/main/mods/armor_model_api-fabric-1.1.2+26.1.2.jar) (Custom Armor)
 
-Resource pack (highly recommended):
+#### Resource pack (highly recommended):
 https://raw.githubusercontent.com/GrumbleCraft/gc_season2_world/refs/heads/main/Grumblecraft%20Season%202%20Final%20Server%20Resource%20Pack.zip
-
 Make sure to install the resource pack, which is bundled in this world download. Move the zip file to the .minecraft/resourcepack/ folder. Rename it if you want. Then make sure to enable it in Options > Resource Packs
 
 
-Loading the game:
+## Loading the game:
 1. Experimental Settings Warning : Click "I know what I'm doing!" - this is only because we have a custom data pack for paintings. 
 2. Setup Simple Voice Chat (hit "V" in game) to enable the custom audio
