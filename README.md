@@ -1,7 +1,7 @@
 # Welcome to GrumbleCraft Season 2's official world download.
 
 ## Setup Instructions
-1. Download and unzip the Minecraft instance (world, mods, resourcepack included). Download: https://github.com/GrumbleCraft/gc_season2_world/archive/refs/heads/main.zip
+1. Download and unzip the Minecraft instance (world, mods, resourcepack included). [Download Instance](https://github.com/GrumbleCraft/gc_season2_world/archive/refs/heads/main.zip)
 2. Use your launcher to create a fabric 26.1.2 instance
 3. Move contents of "gc_season2_world-main" into your new instance's .minecraft folder.
 
