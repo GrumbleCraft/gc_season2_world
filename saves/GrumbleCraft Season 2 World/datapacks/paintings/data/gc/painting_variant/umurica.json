@@ -1,0 +1,12 @@
+{
+    "asset_id": "gc:umurica",
+    "author": {
+        "translate": "painting.gc.umurica.author"
+    },
+    "title": {
+        "color": "green",
+        "translate": "painting.gc.umurica.title"
+    },
+    "height": 2,
+    "width": 4
+}

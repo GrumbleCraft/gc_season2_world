@@ -1,0 +1,13 @@
+{
+  "asset_id": "gc:monalisa",
+  "title": {
+    "color": "yellow",
+    "translate": "painting.gc.monalisa.title"
+  },
+  "author": {
+    "color": "gray",
+    "translate": "painting.gc.monalisa.author"
+  },
+  "width": 2,
+  "height": 3
+}

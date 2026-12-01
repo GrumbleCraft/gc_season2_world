@@ -1,0 +1,13 @@
+{
+    "asset_id": "gc:s1_map",
+    "author": {
+        "color": "gray",
+        "translate": "painting.gc.s1_map.author"
+    },
+    "title": {
+        "color": "green",
+        "translate": "painting.gc.s1_map.title"
+    },
+    "height": 4,
+    "width": 4
+}

@@ -1,0 +1,12 @@
+{
+    "asset_id": "gc:founders",
+    "author": {
+        "translate": "painting.gc.founders.author"
+    },
+    "title": {
+        "color": "green",
+        "translate": "painting.gc.founders.title"
+    },
+    "height": 3,
+    "width": 4
+}

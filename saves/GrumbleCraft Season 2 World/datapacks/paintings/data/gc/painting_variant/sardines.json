@@ -1,0 +1,13 @@
+{
+  "asset_id": "gc:sardines",
+  "title": {
+    "color": "yellow",
+    "translate": "painting.gc.sardines.title"
+  },
+  "author": {
+    "color": "gray",
+    "translate": "painting.gc.sardines.author"
+  },
+  "width": 4,
+  "height": 4
+}

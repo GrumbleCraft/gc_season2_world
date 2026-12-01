@@ -1,0 +1,13 @@
+{
+  "asset_id": "gc:verdant",
+  "title": {
+    "color": "yellow",
+    "translate": "painting.gc.verdant.title"
+  },
+  "author": {
+    "color": "gray",
+    "translate": "painting.gc.verdant.author"
+  },
+  "width": 3,
+  "height": 4
+}

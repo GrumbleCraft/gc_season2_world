@@ -1,0 +1,12 @@
+{
+    "asset_id": "gc:new_zealand_poster",
+    "author": {
+        "translate": "painting.gc.new_zealand_poster.author"
+    },
+    "title": {
+        "color": "green",
+        "translate": "painting.gc.new_zealand_poster.title"
+    },
+    "height": 4,
+    "width": 3
+}

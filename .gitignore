@@ -1,0 +1,7 @@
+config
+logs
+command_history.txt
+usercache.json
+realms_persistence.json
+.fabric
+downloads

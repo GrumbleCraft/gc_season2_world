@@ -1,0 +1,12 @@
+{
+    "asset_id": "gc:dragon",
+    "author": {
+        "translate": "painting.gc.dragon.author"
+    },
+    "title": {
+        "color": "green",
+        "translate": "painting.gc.dragon.title"
+    },
+    "height": 4,
+    "width": 4
+}

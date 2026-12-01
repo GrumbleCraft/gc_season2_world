@@ -1,0 +1,13 @@
+{
+  "asset_id": "gc:monarobo",
+  "title": {
+    "color": "yellow",
+    "translate": "painting.gc.monarobo.title"
+  },
+  "author": {
+    "color": "gray",
+    "translate": "painting.gc.monarobo.author"
+  },
+  "width": 2,
+  "height": 3
+}

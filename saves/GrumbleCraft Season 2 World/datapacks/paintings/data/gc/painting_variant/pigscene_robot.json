@@ -1,0 +1,12 @@
+{
+    "asset_id": "gc:pigscene_robot",
+    "author": {
+        "translate": "painting.gc.pigscene_robot.author"
+    },
+    "title": {
+        "color": "green",
+        "translate": "painting.gc.pigscene_robot.title"
+    },
+    "height": 4,
+    "width": 4
+}

@@ -1,0 +1,12 @@
+{
+    "asset_id": "gc:magoose_on_horse",
+    "author": {
+        "translate": "painting.gc.magoose_on_horse.author"
+    },
+    "title": {
+        "color": "green",
+        "translate": "painting.gc.magoose_on_horse.title"
+    },
+    "height": 4,
+    "width": 4
+}

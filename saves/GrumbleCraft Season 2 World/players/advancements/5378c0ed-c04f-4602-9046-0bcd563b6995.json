@@ -1,0 +1,4638 @@
+{
+  "jodek:mobs": {
+    "criteria": {
+      "tick": "2026-01-12 16:36:18 +0000"
+    },
+    "done": true
+  },
+  "armor_statues:enable": {
+    "criteria": {
+      "tick": "2026-01-12 16:36:18 +0000"
+    },
+    "done": true
+  },
+  "minecraft:recipes/decorations/crafting_table": {
+    "criteria": {
+      "unlock_right_away": "2026-01-12 16:36:18 +0000"
+    },
+    "done": true
+  },
+  "tropicalfish:global_tick": {
+    "criteria": {
+      "active": "2026-01-12 16:36:18 +0000"
+    },
+    "done": true
+  },
+  "jodek:no_enderman_grief": {
+    "criteria": {
+      "tick": "2026-01-12 16:36:18 +0000"
+    },
+    "done": true
+  },
+  "vanillatweaks:custom_nether_portals": {
+    "criteria": {
+      "tick": "2026-01-12 16:36:18 +0000"
+    },
+    "done": true
+  },
+  "vanillatweaks:mini_blocks": {
+    "criteria": {
+      "tick": "2026-01-12 16:36:18 +0000"
+    },
+    "done": true
+  },
+  "custom_roleplay_data:custom_roleplay_data": {
+    "criteria": {
+      "tick": "2026-01-12 16:36:18 +0000"
+    },
+    "done": true
+  },
+  "vanillatweaks:root": {
+    "criteria": {
+      "tick": "2026-01-12 16:36:18 +0000"
+    },
+    "done": true
+  },
+  "vanillatweaks:player_head_drops": {
+    "criteria": {
+      "tick": "2026-01-12 16:36:18 +0000"
+    },
+    "done": true
+  },
+  "vanillatweaks:armor_statues": {
+    "criteria": {
+      "tick": "2026-01-12 16:36:18 +0000"
+    },
+    "done": true
+  },
+  "vanillatweaks:afk_display": {
+    "criteria": {
+      "tick": "2026-01-12 16:36:18 +0000"
+    },
+    "done": true
+  },
+  "jodek:root": {
+    "criteria": {
+      "tick": "2026-01-12 16:36:18 +0000"
+    },
+    "done": true
+  },
+  "vanillatweaks:more_mob_heads": {
+    "criteria": {
+      "tick": "2026-01-12 16:36:18 +0000"
+    },
+    "done": true
+  },
+  "vanillatweaks:anti_enderman_grief": {
+    "criteria": {
+      "tick": "2026-01-12 16:36:18 +0000"
+    },
+    "done": true
+  },
+  "vanillatweaks:silence_mobs": {
+    "criteria": {
+      "tick": "2026-01-12 16:36:18 +0000"
+    },
+    "done": true
+  },
+  "minecraft:adventure/adventuring_time": {
+    "criteria": {
+      "minecraft:forest": "2026-01-12 19:10:56 +0000",
+      "minecraft:taiga": "2026-01-26 05:01:13 +0000",
+      "minecraft:deep_ocean": "2026-01-26 04:55:41 +0000",
+      "minecraft:lush_caves": "2026-01-12 22:34:08 +0000",
+      "minecraft:desert": "2026-01-12 21:17:32 +0000",
+      "minecraft:jungle": "2026-01-12 22:10:12 +0000",
+      "minecraft:ocean": "2026-01-26 04:17:15 +0000",
+      "minecraft:sunflower_plains": "2026-01-26 05:00:07 +0000",
+      "minecraft:wooded_badlands": "2026-01-12 21:32:54 +0000",
+      "minecraft:bamboo_jungle": "2026-01-12 21:31:27 +0000",
+      "minecraft:windswept_savanna": "2026-01-12 22:13:02 +0000",
+      "minecraft:warm_ocean": "2026-01-12 22:13:07 +0000",
+      "minecraft:deep_lukewarm_ocean": "2026-01-26 04:55:30 +0000",
+      "minecraft:badlands": "2026-01-12 21:44:54 +0000",
+      "minecraft:flower_forest": "2026-01-26 04:56:23 +0000",
+      "minecraft:beach": "2026-01-12 21:34:55 +0000",
+      "minecraft:mangrove_swamp": "2026-01-12 21:41:24 +0000",
+      "minecraft:sparse_jungle": "2026-01-12 18:55:29 +0000",
+      "minecraft:river": "2026-01-12 19:10:55 +0000",
+      "minecraft:lukewarm_ocean": "2026-01-12 21:12:58 +0000",
+      "minecraft:stony_shore": "2026-01-26 05:00:09 +0000",
+      "minecraft:dripstone_caves": "2026-01-26 05:01:28 +0000",
+      "minecraft:old_growth_birch_forest": "2026-01-12 21:59:18 +0000",
+      "minecraft:meadow": "2026-01-12 21:54:23 +0000",
+      "minecraft:savanna": "2026-01-12 21:23:10 +0000",
+      "minecraft:plains": "2026-01-12 16:36:19 +0000",
+      "minecraft:pale_garden": "2026-01-12 21:52:02 +0000"
+    },
+    "done": false
+  },
+  "minecraft:husbandry/balanced_diet": {
+    "criteria": {
+      "cooked_chicken": "2026-02-28 06:06:15 +0000",
+      "cooked_beef": "2026-01-12 18:25:18 +0000",
+      "golden_carrot": "2026-01-12 22:32:51 +0000"
+    },
+    "done": false
+  },
+  "minecraft:husbandry/root": {
+    "criteria": {
+      "consumed_item": "2026-01-12 18:25:18 +0000"
+    },
+    "done": true
+  },
+  "minecraft:end/elytra": {
+    "criteria": {
+      "elytra": "2026-01-12 19:03:36 +0000"
+    },
+    "done": true
+  },
+  "minecraft:recipes/building_blocks/oak_planks": {
+    "criteria": {
+      "has_logs": "2026-01-12 19:05:20 +0000"
+    },
+    "done": true
+  },
+  "minecraft:recipes/misc/charcoal": {
+    "criteria": {
+      "has_log": "2026-01-12 19:05:20 +0000"
+    },
+    "done": true
+  },
+  "minecraft:recipes/combat/diamond_boots": {
+    "criteria": {
+      "has_diamond": "2026-01-12 19:07:19 +0000"
+    },
+    "done": true
+  },
+  "minecraft:recipes/combat/diamond_sword": {
+    "criteria": {
+      "has_diamond": "2026-01-12 19:07:19 +0000"
+    },
+    "done": true
+  },
+  "minecraft:recipes/combat/diamond_chestplate": {
+    "criteria": {
+      "has_diamond": "2026-01-12 19:07:19 +0000"
+    },
+    "done": true
+  },
+  "minecraft:recipes/combat/diamond_helmet": {
+    "criteria": {
+      "has_diamond": "2026-01-12 19:07:19 +0000"
+    },
+    "done": true
+  },
+  "minecraft:recipes/combat/diamond_leggings": {
+    "criteria": {
+      "has_diamond": "2026-01-12 19:07:19 +0000"
+    },
+    "done": true
+  },
+  "minecraft:recipes/building_blocks/diamond_block": {
+    "criteria": {
+      "has_diamond": "2026-01-12 19:07:19 +0000"
+    },
+    "done": true
+  },
+  "minecraft:recipes/tools/diamond_pickaxe": {
+    "criteria": {
+      "has_diamond": "2026-01-12 19:07:19 +0000"
+    },
+    "done": true
+  },
+  "minecraft:recipes/tools/diamond_shovel": {
+    "criteria": {
+      "has_diamond": "2026-01-12 19:07:19 +0000"
+    },
+    "done": true
+  },
+  "minecraft:recipes/tools/diamond_axe": {
+    "criteria": {
+      "has_diamond": "2026-01-12 19:07:19 +0000"
+    },
+    "done": true
+  },
+  "minecraft:recipes/decorations/jukebox": {
+    "criteria": {
+      "has_diamond": "2026-01-12 19:07:19 +0000"
+    },
+    "done": true
+  },
+  "minecraft:recipes/tools/diamond_hoe": {
+    "criteria": {
+      "has_diamond": "2026-01-12 19:07:19 +0000"
+    },
+    "done": true
+  },
+  "minecraft:story/mine_diamond": {
+    "criteria": {
+      "diamond": "2026-01-12 19:07:19 +0000"
+    },
+    "done": true
+  },
+  "minecraft:recipes/transportation/cherry_boat": {
+    "criteria": {
+      "in_water": "2026-01-12 19:10:55 +0000"
+    },
+    "done": true
+  },
+  "minecraft:recipes/transportation/jungle_boat": {
+    "criteria": {
+      "in_water": "2026-01-12 19:10:55 +0000"
+    },
+    "done": true
+  },
+  "minecraft:recipes/transportation/birch_boat": {
+    "criteria": {
+      "in_water": "2026-01-12 19:10:55 +0000"
+    },
+    "done": true
+  },
+  "minecraft:recipes/transportation/dark_oak_boat": {
+    "criteria": {
+      "in_water": "2026-01-12 19:10:55 +0000"
+    },
+    "done": true
+  },
+  "minecraft:recipes/transportation/acacia_boat": {
+    "criteria": {
+      "in_water": "2026-01-12 19:10:55 +0000"
+    },
+    "done": true
+  },
+  "minecraft:recipes/transportation/bamboo_raft": {
+    "criteria": {
+      "in_water": "2026-01-12 19:10:55 +0000"
+    },
+    "done": true
+  },
+  "minecraft:recipes/transportation/mangrove_boat": {
+    "criteria": {
+      "in_water": "2026-01-12 19:10:55 +0000"
+    },
+    "done": true
+  },
+  "minecraft:recipes/transportation/oak_boat": {
+    "criteria": {
+      "in_water": "2026-01-12 19:10:55 +0000"
+    },
+    "done": true
+  },
+  "minecraft:recipes/transportation/pale_oak_boat": {
+    "criteria": {
+      "in_water": "2026-01-12 19:10:55 +0000"
+    },
+    "done": true
+  },
+  "minecraft:recipes/transportation/spruce_boat": {
+    "criteria": {
+      "in_water": "2026-01-12 19:10:55 +0000"
+    },
+    "done": true
+  },
+  "minecraft:recipes/building_blocks/oak_wood": {
+    "criteria": {
+      "has_log": "2026-01-12 19:11:13 +0000"
+    },
+    "done": true
+  },
+  "mini_blocks:recipes/oak_log": {
+    "criteria": {
+      "has_item": "2026-01-12 19:11:13 +0000"
+    },
+    "done": true
+  },
+  "minecraft:recipes/combat/wooden_sword": {
+    "criteria": {
+      "has_stick": "2026-01-12 19:11:34 +0000"
+    },
+    "done": true
+  },
+  "minecraft:recipes/tools/wooden_axe": {
+    "criteria": {
+      "has_stick": "2026-01-12 19:11:34 +0000"
+    },
+    "done": true
+  },
+  "minecraft:recipes/decorations/campfire": {
+    "criteria": {
+      "has_stick": "2026-01-12 19:11:34 +0000"
+    },
+    "done": true
+  },
+  "minecraft:recipes/tools/wooden_hoe": {
+    "criteria": {
+      "has_stick": "2026-01-12 19:11:34 +0000"
+    },
+    "done": true
+  },
+  "minecraft:recipes/tools/wooden_pickaxe": {
+    "criteria": {
+      "has_stick": "2026-01-12 19:11:34 +0000"
+    },
+    "done": true
+  },
+  "minecraft:recipes/decorations/ladder": {
+    "criteria": {
+      "has_stick": "2026-01-12 19:11:34 +0000"
+    },
+    "done": true
+  },
+  "minecraft:recipes/tools/wooden_shovel": {
+    "criteria": {
+      "has_stick": "2026-01-12 19:11:34 +0000"
+    },
+    "done": true
+  },
+  "minecraft:recipes/redstone/oak_fence_gate": {
+    "criteria": {
+      "has_planks": "2026-01-12 19:11:57 +0000"
+    },
+    "done": true
+  },
+  "minecraft:recipes/redstone/oak_button": {
+    "criteria": {
+      "has_planks": "2026-01-12 19:11:57 +0000"
+    },
+    "done": true
+  },
+  "minecraft:recipes/misc/stick": {
+    "criteria": {
+      "has_planks": "2026-01-12 19:11:57 +0000"
+    },
+    "done": true
+  },
+  "minecraft:recipes/decorations/oak_sign": {
+    "criteria": {
+      "has_planks": "2026-01-12 19:11:57 +0000"
+    },
+    "done": true
+  },
+  "minecraft:recipes/building_blocks/oak_stairs": {
+    "criteria": {
+      "has_planks": "2026-01-12 19:11:57 +0000"
+    },
+    "done": true
+  },
+  "minecraft:recipes/redstone/oak_trapdoor": {
+    "criteria": {
+      "has_planks": "2026-01-12 19:11:57 +0000"
+    },
+    "done": true
+  },
+  "minecraft:recipes/decorations/barrel": {
+    "criteria": {
+      "has_planks": "2026-01-12 19:11:57 +0000"
+    },
+    "done": true
+  },
+  "minecraft:recipes/building_blocks/oak_slab": {
+    "criteria": {
+      "has_planks": "2026-01-12 19:11:57 +0000"
+    },
+    "done": true
+  },
+  "mini_blocks:recipes/oak_planks": {
+    "criteria": {
+      "has_item": "2026-01-12 19:11:57 +0000"
+    },
+    "done": true
+  },
+  "minecraft:recipes/redstone/oak_pressure_plate": {
+    "criteria": {
+      "has_planks": "2026-01-12 19:11:57 +0000"
+    },
+    "done": true
+  },
+  "minecraft:recipes/redstone/oak_door": {
+    "criteria": {
+      "has_planks": "2026-01-12 19:11:57 +0000"
+    },
+    "done": true
+  },
+  "minecraft:recipes/decorations/oak_fence": {
+    "criteria": {
+      "has_planks": "2026-01-12 19:11:57 +0000"
+    },
+    "done": true
+  },
+  "minecraft:adventure/root": {
+    "criteria": {
+      "killed_by_something": "2026-01-12 19:16:53 +0000"
+    },
+    "done": true
+  },
+  "minecraft:recipes/decorations/lime_shulker_box": {
+    "criteria": {
+      "has_shulker_box": "2026-01-12 20:28:15 +0000"
+    },
+    "done": true
+  },
+  "minecraft:recipes/decorations/brown_shulker_box": {
+    "criteria": {
+      "has_shulker_box": "2026-01-12 20:28:15 +0000"
+    },
+    "done": true
+  },
+  "minecraft:recipes/decorations/orange_shulker_box": {
+    "criteria": {
+      "has_shulker_box": "2026-01-12 20:28:15 +0000"
+    },
+    "done": true
+  },
+  "minecraft:recipes/decorations/blue_shulker_box": {
+    "criteria": {
+      "has_shulker_box": "2026-01-12 20:28:15 +0000"
+    },
+    "done": true
+  },
+  "minecraft:recipes/decorations/cyan_shulker_box": {
+    "criteria": {
+      "has_shulker_box": "2026-01-12 20:28:15 +0000"
+    },
+    "done": true
+  },
+  "minecraft:recipes/decorations/black_shulker_box": {
+    "criteria": {
+      "has_shulker_box": "2026-01-12 20:28:15 +0000"
+    },
+    "done": true
+  },
+  "minecraft:recipes/decorations/red_shulker_box": {
+    "criteria": {
+      "has_shulker_box": "2026-01-12 20:28:15 +0000"
+    },
+    "done": true
+  },
+  "minecraft:recipes/decorations/white_shulker_box": {
+    "criteria": {
+      "has_shulker_box": "2026-01-12 20:28:15 +0000"
+    },
+    "done": true
+  },
+  "minecraft:recipes/decorations/light_blue_shulker_box": {
+    "criteria": {
+      "has_shulker_box": "2026-01-12 20:28:15 +0000"
+    },
+    "done": true
+  },
+  "minecraft:recipes/decorations/light_gray_shulker_box": {
+    "criteria": {
+      "has_shulker_box": "2026-01-12 20:28:15 +0000"
+    },
+    "done": true
+  },
+  "minecraft:recipes/decorations/magenta_shulker_box": {
+    "criteria": {
+      "has_shulker_box": "2026-01-12 20:28:15 +0000"
+    },
+    "done": true
+  },
+  "minecraft:recipes/decorations/gray_shulker_box": {
+    "criteria": {
+      "has_shulker_box": "2026-01-12 20:28:15 +0000"
+    },
+    "done": true
+  },
+  "minecraft:recipes/decorations/pink_shulker_box": {
+    "criteria": {
+      "has_shulker_box": "2026-01-12 20:28:15 +0000"
+    },
+    "done": true
+  },
+  "minecraft:recipes/decorations/purple_shulker_box": {
+    "criteria": {
+      "has_shulker_box": "2026-01-12 20:28:15 +0000"
+    },
+    "done": true
+  },
+  "minecraft:recipes/decorations/yellow_shulker_box": {
+    "criteria": {
+      "has_shulker_box": "2026-01-12 20:28:15 +0000"
+    },
+    "done": true
+  },
+  "minecraft:recipes/decorations/green_shulker_box": {
+    "criteria": {
+      "has_shulker_box": "2026-01-12 20:28:15 +0000"
+    },
+    "done": true
+  },
+  "minecraft:recipes/decorations/chest": {
+    "criteria": {
+      "has_lots_of_items": "2026-01-12 20:28:44 +0000"
+    },
+    "done": true
+  },
+  "minecraft:recipes/food/pumpkin_pie": {
+    "criteria": {
+      "has_carved_pumpkin": "2026-01-12 20:34:20 +0000"
+    },
+    "done": true
+  },
+  "minecraft:recipes/building_blocks/jack_o_lantern": {
+    "criteria": {
+      "has_carved_pumpkin": "2026-01-12 20:34:20 +0000"
+    },
+    "done": true
+  },
+  "minecraft:recipes/misc/yellow_dye_from_dandelion": {
+    "criteria": {
+      "has_dandelion": "2026-01-12 20:52:12 +0000"
+    },
+    "done": true
+  },
+  "minecraft:recipes/food/suspicious_stew_from_dandelion": {
+    "criteria": {
+      "has_dandelion": "2026-01-12 20:52:12 +0000"
+    },
+    "done": true
+  },
+  "minecraft:recipes/misc/iron_nugget_from_smelting": {
+    "criteria": {
+      "has_chainmail_leggings": "2026-01-12 21:03:08 +0000"
+    },
+    "done": true
+  },
+  "minecraft:recipes/misc/iron_nugget_from_blasting": {
+    "criteria": {
+      "has_chainmail_leggings": "2026-01-12 21:03:08 +0000"
+    },
+    "done": true
+  },
+  "minecraft:recipes/tools/golden_hoe": {
+    "criteria": {
+      "has_gold_ingot": "2026-01-12 21:03:28 +0000"
+    },
+    "done": true
+  },
+  "minecraft:recipes/tools/golden_shovel": {
+    "criteria": {
+      "has_gold_ingot": "2026-01-12 21:03:28 +0000"
+    },
+    "done": true
+  },
+  "minecraft:recipes/combat/golden_boots": {
+    "criteria": {
+      "has_gold_ingot": "2026-01-12 21:03:28 +0000"
+    },
+    "done": true
+  },
+  "minecraft:recipes/building_blocks/gold_block": {
+    "criteria": {
+      "has_gold_ingot": "2026-01-12 21:03:28 +0000"
+    },
+    "done": true
+  },
+  "minecraft:recipes/combat/golden_leggings": {
+    "criteria": {
+      "has_gold_ingot": "2026-01-12 21:03:28 +0000"
+    },
+    "done": true
+  },
+  "minecraft:recipes/tools/golden_pickaxe": {
+    "criteria": {
+      "has_gold_ingot": "2026-01-12 21:03:28 +0000"
+    },
+    "done": true
+  },
+  "minecraft:recipes/redstone/light_weighted_pressure_plate": {
+    "criteria": {
+      "has_gold_ingot": "2026-01-12 21:03:28 +0000"
+    },
+    "done": true
+  },
+  "minecraft:recipes/tools/golden_axe": {
+    "criteria": {
+      "has_gold_ingot": "2026-01-12 21:03:28 +0000"
+    },
+    "done": true
+  },
+  "minecraft:recipes/combat/golden_sword": {
+    "criteria": {
+      "has_gold_ingot": "2026-01-12 21:03:28 +0000"
+    },
+    "done": true
+  },
+  "minecraft:recipes/combat/golden_helmet": {
+    "criteria": {
+      "has_gold_ingot": "2026-01-12 21:03:28 +0000"
+    },
+    "done": true
+  },
+  "minecraft:recipes/food/golden_apple": {
+    "criteria": {
+      "has_gold_ingot": "2026-01-12 21:03:28 +0000"
+    },
+    "done": true
+  },
+  "minecraft:recipes/combat/golden_chestplate": {
+    "criteria": {
+      "has_gold_ingot": "2026-01-12 21:03:28 +0000"
+    },
+    "done": true
+  },
+  "minecraft:recipes/misc/gold_nugget": {
+    "criteria": {
+      "has_gold_ingot": "2026-01-12 21:03:28 +0000"
+    },
+    "done": true
+  },
+  "mini_blocks:recipes/shulker_box": {
+    "criteria": {
+      "has_item": "2026-01-12 21:06:04 +0000"
+    },
+    "done": true
+  },
+  "minecraft:recipes/building_blocks/waxed_oxidized_copper_golem_statue_from_honeycomb": {
+    "criteria": {
+      "has_oxidized_copper_golem_statue": "2026-01-12 21:40:35 +0000"
+    },
+    "done": true
+  },
+  "minecraft:story/enter_the_nether": {
+    "criteria": {
+      "entered_nether": "2026-01-12 21:41:59 +0000"
+    },
+    "done": true
+  },
+  "minecraft:nether/explore_nether": {
+    "criteria": {
+      "minecraft:crimson_forest": "2026-01-12 21:55:38 +0000",
+      "minecraft:nether_wastes": "2026-01-12 21:41:59 +0000",
+      "minecraft:soul_sand_valley": "2026-01-12 22:09:53 +0000",
+      "minecraft:basalt_deltas": "2026-01-12 21:42:38 +0000",
+      "minecraft:warped_forest": "2026-01-12 21:51:48 +0000"
+    },
+    "done": true
+  },
+  "minecraft:nether/root": {
+    "criteria": {
+      "entered_nether": "2026-01-12 21:41:59 +0000"
+    },
+    "done": true
+  },
+  "minecraft:adventure/kill_a_mob": {
+    "criteria": {
+      "minecraft:pillager": "2026-01-12 22:03:20 +0000"
+    },
+    "done": true
+  },
+  "minecraft:adventure/kill_all_mobs": {
+    "criteria": {
+      "minecraft:pillager": "2026-01-12 22:03:20 +0000",
+      "minecraft:skeleton": "2026-01-26 04:42:58 +0000",
+      "minecraft:breeze": "2026-02-28 05:25:39 +0000",
+      "minecraft:enderman": "2026-02-28 07:41:59 +0000",
+      "minecraft:stray": "2026-02-28 05:20:51 +0000",
+      "minecraft:zombie": "2026-01-12 22:54:57 +0000",
+      "minecraft:husk": "2026-01-12 23:05:58 +0000",
+      "minecraft:bogged": "2026-01-12 23:16:20 +0000",
+      "minecraft:slime": "2026-02-28 06:08:35 +0000"
+    },
+    "done": false
+  },
+  "minecraft:story/follow_ender_eye": {
+    "criteria": {
+      "in_stronghold": "2026-01-12 22:05:35 +0000"
+    },
+    "done": true
+  },
+  "minecraft:end/root": {
+    "criteria": {
+      "entered_end": "2026-01-12 22:05:44 +0000"
+    },
+    "done": true
+  },
+  "minecraft:story/enter_the_end": {
+    "criteria": {
+      "entered_end": "2026-01-12 22:05:44 +0000"
+    },
+    "done": true
+  },
+  "minecraft:recipes/building_blocks/cherry_wood": {
+    "criteria": {
+      "has_log": "2026-01-12 22:28:15 +0000"
+    },
+    "done": true
+  },
+  "minecraft:recipes/building_blocks/cherry_planks": {
+    "criteria": {
+      "has_log": "2026-01-12 22:28:15 +0000"
+    },
+    "done": true
+  },
+  "mini_blocks:recipes/cherry_log": {
+    "criteria": {
+      "has_item": "2026-01-12 22:28:15 +0000"
+    },
+    "done": true
+  },
+  "minecraft:recipes/building_blocks/cherry_slab": {
+    "criteria": {
+      "has_planks": "2026-01-12 22:28:20 +0000"
+    },
+    "done": true
+  },
+  "minecraft:recipes/building_blocks/cherry_stairs": {
+    "criteria": {
+      "has_planks": "2026-01-12 22:28:20 +0000"
+    },
+    "done": true
+  },
+  "minecraft:recipes/decorations/cherry_sign": {
+    "criteria": {
+      "has_planks": "2026-01-12 22:28:20 +0000"
+    },
+    "done": true
+  },
+  "mini_blocks:recipes/cherry_planks": {
+    "criteria": {
+      "has_item": "2026-01-12 22:28:20 +0000"
+    },
+    "done": true
+  },
+  "minecraft:recipes/redstone/cherry_button": {
+    "criteria": {
+      "has_planks": "2026-01-12 22:28:20 +0000"
+    },
+    "done": true
+  },
+  "minecraft:recipes/redstone/cherry_fence_gate": {
+    "criteria": {
+      "has_planks": "2026-01-12 22:28:20 +0000"
+    },
+    "done": true
+  },
+  "minecraft:recipes/redstone/cherry_trapdoor": {
+    "criteria": {
+      "has_planks": "2026-01-12 22:28:20 +0000"
+    },
+    "done": true
+  },
+  "minecraft:recipes/redstone/cherry_door": {
+    "criteria": {
+      "has_planks": "2026-01-12 22:28:20 +0000"
+    },
+    "done": true
+  },
+  "minecraft:recipes/redstone/cherry_pressure_plate": {
+    "criteria": {
+      "has_planks": "2026-01-12 22:28:20 +0000"
+    },
+    "done": true
+  },
+  "minecraft:recipes/decorations/cherry_fence": {
+    "criteria": {
+      "has_planks": "2026-01-12 22:28:20 +0000"
+    },
+    "done": true
+  },
+  "mini_blocks:recipes/crafting_table": {
+    "criteria": {
+      "has_item": "2026-01-12 22:29:04 +0000"
+    },
+    "done": true
+  },
+  "minecraft:story/root": {
+    "criteria": {
+      "crafting_table": "2026-01-12 22:29:04 +0000"
+    },
+    "done": true
+  },
+  "minecraft:recipes/transportation/birch_chest_boat": {
+    "criteria": {
+      "has_boat": "2026-01-12 22:29:44 +0000"
+    },
+    "done": true
+  },
+  "minecraft:recipes/transportation/oak_chest_boat": {
+    "criteria": {
+      "has_boat": "2026-01-12 22:29:44 +0000"
+    },
+    "done": true
+  },
+  "minecraft:recipes/transportation/jungle_chest_boat": {
+    "criteria": {
+      "has_boat": "2026-01-12 22:29:44 +0000"
+    },
+    "done": true
+  },
+  "minecraft:recipes/transportation/cherry_chest_boat": {
+    "criteria": {
+      "has_boat": "2026-01-12 22:29:44 +0000"
+    },
+    "done": true
+  },
+  "minecraft:recipes/transportation/bamboo_chest_raft": {
+    "criteria": {
+      "has_boat": "2026-01-12 22:29:44 +0000"
+    },
+    "done": true
+  },
+  "minecraft:recipes/transportation/dark_oak_chest_boat": {
+    "criteria": {
+      "has_boat": "2026-01-12 22:29:44 +0000"
+    },
+    "done": true
+  },
+  "minecraft:recipes/transportation/pale_oak_chest_boat": {
+    "criteria": {
+      "has_boat": "2026-01-12 22:29:44 +0000"
+    },
+    "done": true
+  },
+  "minecraft:recipes/transportation/spruce_chest_boat": {
+    "criteria": {
+      "has_boat": "2026-01-12 22:29:44 +0000"
+    },
+    "done": true
+  },
+  "minecraft:recipes/transportation/acacia_chest_boat": {
+    "criteria": {
+      "has_boat": "2026-01-12 22:29:44 +0000"
+    },
+    "done": true
+  },
+  "minecraft:recipes/transportation/mangrove_chest_boat": {
+    "criteria": {
+      "has_boat": "2026-01-12 22:29:44 +0000"
+    },
+    "done": true
+  },
+  "mini_blocks:recipes/pumpkin": {
+    "criteria": {
+      "has_item": "2026-01-12 22:32:26 +0000"
+    },
+    "done": true
+  },
+  "minecraft:recipes/misc/pumpkin_seeds": {
+    "criteria": {
+      "has_pumpkin": "2026-01-12 22:32:26 +0000"
+    },
+    "done": true
+  },
+  "mini_blocks:recipes/dirt": {
+    "criteria": {
+      "has_item": "2026-01-12 22:32:54 +0000"
+    },
+    "done": true
+  },
+  "minecraft:recipes/redstone/lever": {
+    "criteria": {
+      "has_cobblestone": "2026-01-12 22:33:00 +0000"
+    },
+    "done": true
+  },
+  "minecraft:recipes/decorations/cobblestone_wall": {
+    "criteria": {
+      "has_cobblestone": "2026-01-12 22:33:00 +0000"
+    },
+    "done": true
+  },
+  "minecraft:recipes/building_blocks/cobblestone_slab_from_cobblestone_stonecutting": {
+    "criteria": {
+      "has_cobblestone": "2026-01-12 22:33:00 +0000"
+    },
+    "done": true
+  },
+  "minecraft:recipes/combat/stone_sword": {
+    "criteria": {
+      "has_cobblestone": "2026-01-12 22:33:00 +0000"
+    },
+    "done": true
+  },
+  "minecraft:recipes/building_blocks/cobblestone_slab": {
+    "criteria": {
+      "has_cobblestone": "2026-01-12 22:33:00 +0000"
+    },
+    "done": true
+  },
+  "minecraft:recipes/tools/stone_hoe": {
+    "criteria": {
+      "has_cobblestone": "2026-01-12 22:33:00 +0000"
+    },
+    "done": true
+  },
+  "minecraft:recipes/tools/stone_pickaxe": {
+    "criteria": {
+      "has_cobblestone": "2026-01-12 22:33:00 +0000"
+    },
+    "done": true
+  },
+  "minecraft:story/mine_stone": {
+    "criteria": {
+      "get_stone": "2026-01-12 22:33:00 +0000"
+    },
+    "done": true
+  },
+  "minecraft:recipes/decorations/furnace": {
+    "criteria": {
+      "has_cobblestone": "2026-01-12 22:33:00 +0000"
+    },
+    "done": true
+  },
+  "minecraft:recipes/building_blocks/cobblestone_stairs": {
+    "criteria": {
+      "has_cobblestone": "2026-01-12 22:33:00 +0000"
+    },
+    "done": true
+  },
+  "minecraft:recipes/building_blocks/stone": {
+    "criteria": {
+      "has_cobblestone": "2026-01-12 22:33:00 +0000"
+    },
+    "done": true
+  },
+  "mini_blocks:recipes/cobblestone": {
+    "criteria": {
+      "has_item": "2026-01-12 22:33:00 +0000"
+    },
+    "done": true
+  },
+  "minecraft:recipes/building_blocks/cobblestone_stairs_from_cobblestone_stonecutting": {
+    "criteria": {
+      "has_cobblestone": "2026-01-12 22:33:00 +0000"
+    },
+    "done": true
+  },
+  "minecraft:recipes/tools/stone_axe": {
+    "criteria": {
+      "has_cobblestone": "2026-01-12 22:33:00 +0000"
+    },
+    "done": true
+  },
+  "minecraft:recipes/decorations/cobblestone_wall_from_cobblestone_stonecutting": {
+    "criteria": {
+      "has_cobblestone": "2026-01-12 22:33:00 +0000"
+    },
+    "done": true
+  },
+  "minecraft:recipes/tools/stone_shovel": {
+    "criteria": {
+      "has_cobblestone": "2026-01-12 22:33:00 +0000"
+    },
+    "done": true
+  },
+  "minecraft:recipes/building_blocks/coal_block": {
+    "criteria": {
+      "has_coal": "2026-01-12 22:34:47 +0000"
+    },
+    "done": true
+  },
+  "minecraft:recipes/building_blocks/clay": {
+    "criteria": {
+      "has_clay_ball": "2026-01-12 22:35:41 +0000"
+    },
+    "done": true
+  },
+  "minecraft:recipes/misc/brick": {
+    "criteria": {
+      "has_clay_ball": "2026-01-12 22:35:41 +0000"
+    },
+    "done": true
+  },
+  "minecraft:recipes/building_blocks/polished_granite_slab_from_granite_stonecutting": {
+    "criteria": {
+      "has_granite": "2026-01-12 22:36:26 +0000"
+    },
+    "done": true
+  },
+  "minecraft:recipes/building_blocks/polished_granite_stairs_from_granite_stonecutting": {
+    "criteria": {
+      "has_granite": "2026-01-12 22:36:26 +0000"
+    },
+    "done": true
+  },
+  "minecraft:recipes/building_blocks/granite_slab_from_granite_stonecutting": {
+    "criteria": {
+      "has_granite": "2026-01-12 22:36:26 +0000"
+    },
+    "done": true
+  },
+  "minecraft:recipes/decorations/granite_wall_from_granite_stonecutting": {
+    "criteria": {
+      "has_granite": "2026-01-12 22:36:26 +0000"
+    },
+    "done": true
+  },
+  "minecraft:recipes/building_blocks/granite_stairs": {
+    "criteria": {
+      "has_granite": "2026-01-12 22:36:26 +0000"
+    },
+    "done": true
+  },
+  "minecraft:recipes/building_blocks/granite_slab": {
+    "criteria": {
+      "has_granite": "2026-01-12 22:36:26 +0000"
+    },
+    "done": true
+  },
+  "mini_blocks:recipes/granite": {
+    "criteria": {
+      "has_item": "2026-01-12 22:36:26 +0000"
+    },
+    "done": true
+  },
+  "minecraft:recipes/building_blocks/granite_stairs_from_granite_stonecutting": {
+    "criteria": {
+      "has_granite": "2026-01-12 22:36:26 +0000"
+    },
+    "done": true
+  },
+  "minecraft:recipes/building_blocks/polished_granite_from_granite_stonecutting": {
+    "criteria": {
+      "has_granite": "2026-01-12 22:36:26 +0000"
+    },
+    "done": true
+  },
+  "minecraft:recipes/decorations/granite_wall": {
+    "criteria": {
+      "has_granite": "2026-01-12 22:36:26 +0000"
+    },
+    "done": true
+  },
+  "minecraft:recipes/building_blocks/polished_granite": {
+    "criteria": {
+      "has_granite": "2026-01-12 22:36:26 +0000"
+    },
+    "done": true
+  },
+  "minecraft:recipes/misc/copper_ingot_from_blasting_raw_copper": {
+    "criteria": {
+      "has_raw_copper": "2026-01-12 22:37:07 +0000"
+    },
+    "done": true
+  },
+  "minecraft:recipes/misc/copper_ingot_from_smelting_raw_copper": {
+    "criteria": {
+      "has_raw_copper": "2026-01-12 22:37:07 +0000"
+    },
+    "done": true
+  },
+  "minecraft:recipes/building_blocks/raw_copper_block": {
+    "criteria": {
+      "has_raw_copper": "2026-01-12 22:37:07 +0000"
+    },
+    "done": true
+  },
+  "minecraft:recipes/building_blocks/raw_iron_block": {
+    "criteria": {
+      "has_raw_iron": "2026-01-12 22:38:29 +0000"
+    },
+    "done": true
+  },
+  "minecraft:recipes/misc/iron_ingot_from_blasting_raw_iron": {
+    "criteria": {
+      "has_raw_iron": "2026-01-12 22:38:29 +0000"
+    },
+    "done": true
+  },
+  "minecraft:recipes/misc/iron_ingot_from_smelting_raw_iron": {
+    "criteria": {
+      "has_raw_iron": "2026-01-12 22:38:29 +0000"
+    },
+    "done": true
+  },
+  "minecraft:recipes/building_blocks/gray_concrete_powder": {
+    "criteria": {
+      "has_gravel": "2026-01-12 22:39:27 +0000"
+    },
+    "done": true
+  },
+  "minecraft:recipes/building_blocks/white_concrete_powder": {
+    "criteria": {
+      "has_gravel": "2026-01-12 22:39:27 +0000"
+    },
+    "done": true
+  },
+  "mini_blocks:recipes/gravel": {
+    "criteria": {
+      "has_item": "2026-01-12 22:39:27 +0000"
+    },
+    "done": true
+  },
+  "minecraft:recipes/building_blocks/yellow_concrete_powder": {
+    "criteria": {
+      "has_gravel": "2026-01-12 22:39:27 +0000"
+    },
+    "done": true
+  },
+  "minecraft:recipes/building_blocks/light_blue_concrete_powder": {
+    "criteria": {
+      "has_gravel": "2026-01-12 22:39:27 +0000"
+    },
+    "done": true
+  },
+  "minecraft:recipes/building_blocks/magenta_concrete_powder": {
+    "criteria": {
+      "has_gravel": "2026-01-12 22:39:27 +0000"
+    },
+    "done": true
+  },
+  "minecraft:recipes/building_blocks/green_concrete_powder": {
+    "criteria": {
+      "has_gravel": "2026-01-12 22:39:27 +0000"
+    },
+    "done": true
+  },
+  "minecraft:recipes/building_blocks/coarse_dirt": {
+    "criteria": {
+      "has_gravel": "2026-01-12 22:39:27 +0000"
+    },
+    "done": true
+  },
+  "minecraft:recipes/building_blocks/red_concrete_powder": {
+    "criteria": {
+      "has_gravel": "2026-01-12 22:39:27 +0000"
+    },
+    "done": true
+  },
+  "minecraft:recipes/building_blocks/purple_concrete_powder": {
+    "criteria": {
+      "has_gravel": "2026-01-12 22:39:27 +0000"
+    },
+    "done": true
+  },
+  "minecraft:recipes/building_blocks/light_gray_concrete_powder": {
+    "criteria": {
+      "has_gravel": "2026-01-12 22:39:27 +0000"
+    },
+    "done": true
+  },
+  "minecraft:recipes/building_blocks/blue_concrete_powder": {
+    "criteria": {
+      "has_gravel": "2026-01-12 22:39:27 +0000"
+    },
+    "done": true
+  },
+  "minecraft:recipes/building_blocks/black_concrete_powder": {
+    "criteria": {
+      "has_gravel": "2026-01-12 22:39:27 +0000"
+    },
+    "done": true
+  },
+  "minecraft:recipes/building_blocks/lime_concrete_powder": {
+    "criteria": {
+      "has_gravel": "2026-01-12 22:39:27 +0000"
+    },
+    "done": true
+  },
+  "minecraft:recipes/building_blocks/pink_concrete_powder": {
+    "criteria": {
+      "has_gravel": "2026-01-12 22:39:27 +0000"
+    },
+    "done": true
+  },
+  "minecraft:recipes/building_blocks/orange_concrete_powder": {
+    "criteria": {
+      "has_gravel": "2026-01-12 22:39:27 +0000"
+    },
+    "done": true
+  },
+  "minecraft:recipes/building_blocks/cyan_concrete_powder": {
+    "criteria": {
+      "has_gravel": "2026-01-12 22:39:27 +0000"
+    },
+    "done": true
+  },
+  "minecraft:recipes/building_blocks/brown_concrete_powder": {
+    "criteria": {
+      "has_gravel": "2026-01-12 22:39:27 +0000"
+    },
+    "done": true
+  },
+  "minecraft:recipes/decorations/fletching_table": {
+    "criteria": {
+      "has_flint": "2026-01-12 22:39:34 +0000"
+    },
+    "done": true
+  },
+  "minecraft:recipes/tools/flint_and_steel": {
+    "criteria": {
+      "has_flint": "2026-01-12 22:39:34 +0000"
+    },
+    "done": true
+  },
+  "minecraft:recipes/combat/arrow": {
+    "criteria": {
+      "has_flint": "2026-01-12 22:39:34 +0000"
+    },
+    "done": true
+  },
+  "minecraft:recipes/building_blocks/cobbled_deepslate_stairs_from_cobbled_deepslate_stonecutting": {
+    "criteria": {
+      "has_cobbled_deepslate": "2026-01-12 22:39:58 +0000"
+    },
+    "done": true
+  },
+  "minecraft:recipes/decorations/deepslate_brick_wall_from_cobbled_deepslate_stonecutting": {
+    "criteria": {
+      "has_cobbled_deepslate": "2026-01-12 22:39:58 +0000"
+    },
+    "done": true
+  },
+  "minecraft:recipes/decorations/polished_deepslate_wall_from_cobbled_deepslate_stonecutting": {
+    "criteria": {
+      "has_cobbled_deepslate": "2026-01-12 22:39:58 +0000"
+    },
+    "done": true
+  },
+  "minecraft:recipes/decorations/cobbled_deepslate_wall": {
+    "criteria": {
+      "has_cobbled_deepslate": "2026-01-12 22:39:58 +0000"
+    },
+    "done": true
+  },
+  "minecraft:recipes/building_blocks/cobbled_deepslate_slab_from_cobbled_deepslate_stonecutting": {
+    "criteria": {
+      "has_cobbled_deepslate": "2026-01-12 22:39:58 +0000"
+    },
+    "done": true
+  },
+  "minecraft:recipes/building_blocks/polished_deepslate_stairs_from_cobbled_deepslate_stonecutting": {
+    "criteria": {
+      "has_cobbled_deepslate": "2026-01-12 22:39:58 +0000"
+    },
+    "done": true
+  },
+  "minecraft:recipes/building_blocks/deepslate_tile_slab_from_cobbled_deepslate_stonecutting": {
+    "criteria": {
+      "has_cobbled_deepslate": "2026-01-12 22:39:58 +0000"
+    },
+    "done": true
+  },
+  "mini_blocks:recipes/cobbled_deepslate": {
+    "criteria": {
+      "has_item": "2026-01-12 22:39:58 +0000"
+    },
+    "done": true
+  },
+  "minecraft:recipes/building_blocks/deepslate_tiles_from_cobbled_deepslate_stonecutting": {
+    "criteria": {
+      "has_cobbled_deepslate": "2026-01-12 22:39:58 +0000"
+    },
+    "done": true
+  },
+  "minecraft:recipes/building_blocks/deepslate_bricks_from_cobbled_deepslate_stonecutting": {
+    "criteria": {
+      "has_cobbled_deepslate": "2026-01-12 22:39:58 +0000"
+    },
+    "done": true
+  },
+  "minecraft:recipes/building_blocks/polished_deepslate_slab_from_cobbled_deepslate_stonecutting": {
+    "criteria": {
+      "has_cobbled_deepslate": "2026-01-12 22:39:58 +0000"
+    },
+    "done": true
+  },
+  "minecraft:recipes/building_blocks/cobbled_deepslate_slab": {
+    "criteria": {
+      "has_cobbled_deepslate": "2026-01-12 22:39:58 +0000"
+    },
+    "done": true
+  },
+  "minecraft:recipes/building_blocks/deepslate_brick_slab_from_cobbled_deepslate_stonecutting": {
+    "criteria": {
+      "has_cobbled_deepslate": "2026-01-12 22:39:58 +0000"
+    },
+    "done": true
+  },
+  "minecraft:recipes/building_blocks/deepslate_brick_stairs_from_cobbled_deepslate_stonecutting": {
+    "criteria": {
+      "has_cobbled_deepslate": "2026-01-12 22:39:58 +0000"
+    },
+    "done": true
+  },
+  "minecraft:recipes/building_blocks/deepslate": {
+    "criteria": {
+      "has_cobbled_deepslate": "2026-01-12 22:39:58 +0000"
+    },
+    "done": true
+  },
+  "minecraft:recipes/building_blocks/cobbled_deepslate_stairs": {
+    "criteria": {
+      "has_cobbled_deepslate": "2026-01-12 22:39:58 +0000"
+    },
+    "done": true
+  },
+  "minecraft:recipes/building_blocks/polished_deepslate": {
+    "criteria": {
+      "has_cobbled_deepslate": "2026-01-12 22:39:58 +0000"
+    },
+    "done": true
+  },
+  "minecraft:recipes/decorations/cobbled_deepslate_wall_from_cobbled_deepslate_stonecutting": {
+    "criteria": {
+      "has_cobbled_deepslate": "2026-01-12 22:39:58 +0000"
+    },
+    "done": true
+  },
+  "minecraft:recipes/building_blocks/deepslate_tile_stairs_from_cobbled_deepslate_stonecutting": {
+    "criteria": {
+      "has_cobbled_deepslate": "2026-01-12 22:39:58 +0000"
+    },
+    "done": true
+  },
+  "minecraft:recipes/building_blocks/chiseled_deepslate_from_cobbled_deepslate_stonecutting": {
+    "criteria": {
+      "has_cobbled_deepslate": "2026-01-12 22:39:58 +0000"
+    },
+    "done": true
+  },
+  "minecraft:recipes/decorations/deepslate_tile_wall_from_cobbled_deepslate_stonecutting": {
+    "criteria": {
+      "has_cobbled_deepslate": "2026-01-12 22:39:58 +0000"
+    },
+    "done": true
+  },
+  "minecraft:recipes/building_blocks/polished_deepslate_from_cobbled_deepslate_stonecutting": {
+    "criteria": {
+      "has_cobbled_deepslate": "2026-01-12 22:39:58 +0000"
+    },
+    "done": true
+  },
+  "minecraft:recipes/redstone/redstone_block": {
+    "criteria": {
+      "has_redstone": "2026-01-12 22:41:07 +0000"
+    },
+    "done": true
+  },
+  "minecraft:recipes/tools/clock": {
+    "criteria": {
+      "has_redstone": "2026-01-12 22:41:07 +0000"
+    },
+    "done": true
+  },
+  "minecraft:recipes/redstone/dropper": {
+    "criteria": {
+      "has_redstone": "2026-01-12 22:41:07 +0000"
+    },
+    "done": true
+  },
+  "minecraft:recipes/redstone/piston": {
+    "criteria": {
+      "has_redstone": "2026-01-12 22:41:07 +0000"
+    },
+    "done": true
+  },
+  "minecraft:recipes/redstone/target": {
+    "criteria": {
+      "has_redstone": "2026-01-12 22:41:07 +0000"
+    },
+    "done": true
+  },
+  "minecraft:recipes/redstone/note_block": {
+    "criteria": {
+      "has_redstone": "2026-01-12 22:41:07 +0000"
+    },
+    "done": true
+  },
+  "minecraft:recipes/tools/compass": {
+    "criteria": {
+      "has_redstone": "2026-01-12 22:41:07 +0000"
+    },
+    "done": true
+  },
+  "minecraft:recipes/redstone/redstone_torch": {
+    "criteria": {
+      "has_redstone": "2026-01-12 22:41:07 +0000"
+    },
+    "done": true
+  },
+  "minecraft:recipes/building_blocks/mossy_stone_bricks_from_moss_block": {
+    "criteria": {
+      "has_moss_block": "2026-01-12 22:41:51 +0000"
+    },
+    "done": true
+  },
+  "mini_blocks:recipes/moss_block": {
+    "criteria": {
+      "has_item": "2026-01-12 22:41:51 +0000"
+    },
+    "done": true
+  },
+  "minecraft:recipes/building_blocks/mossy_cobblestone_from_moss_block": {
+    "criteria": {
+      "has_moss_block": "2026-01-12 22:41:51 +0000"
+    },
+    "done": true
+  },
+  "minecraft:recipes/decorations/moss_carpet": {
+    "criteria": {
+      "has_moss_block": "2026-01-12 22:41:51 +0000"
+    },
+    "done": true
+  },
+  "minecraft:recipes/misc/gold_ingot_from_smelting_raw_gold": {
+    "criteria": {
+      "has_raw_gold": "2026-01-12 22:46:39 +0000"
+    },
+    "done": true
+  },
+  "minecraft:recipes/building_blocks/raw_gold_block": {
+    "criteria": {
+      "has_raw_gold": "2026-01-12 22:46:39 +0000"
+    },
+    "done": true
+  },
+  "minecraft:recipes/misc/gold_ingot_from_blasting_raw_gold": {
+    "criteria": {
+      "has_raw_gold": "2026-01-12 22:46:39 +0000"
+    },
+    "done": true
+  },
+  "universal_dyeing:recipes/building_blocks/universal_dyeing/glazed_terracotta": {
+    "criteria": {
+      "has_dye": "2026-01-12 22:47:05 +0000"
+    },
+    "done": false
+  },
+  "universal_dyeing:recipes/building_blocks/universal_dyeing/stained_glass": {
+    "criteria": {
+      "has_dye": "2026-01-12 22:47:05 +0000"
+    },
+    "done": false
+  },
+  "universal_dyeing:recipes/building_blocks/universal_dyeing/candle": {
+    "criteria": {
+      "has_dye": "2026-01-12 22:47:05 +0000",
+      "has_block": "2026-02-28 06:11:22 +0000"
+    },
+    "done": true
+  },
+  "universal_dyeing:recipes/building_blocks/universal_dyeing/concrete_powder": {
+    "criteria": {
+      "has_dye": "2026-01-12 22:47:05 +0000"
+    },
+    "done": false
+  },
+  "minecraft:recipes/misc/blue_dye": {
+    "criteria": {
+      "has_lapis_lazuli": "2026-01-12 22:47:05 +0000"
+    },
+    "done": true
+  },
+  "universal_dyeing:recipes/building_blocks/universal_dyeing/stained_glass_pane": {
+    "criteria": {
+      "has_dye": "2026-01-12 22:47:05 +0000"
+    },
+    "done": false
+  },
+  "universal_dyeing:recipes/building_blocks/universal_dyeing/terracotta": {
+    "criteria": {
+      "has_dye": "2026-01-12 22:47:05 +0000"
+    },
+    "done": false
+  },
+  "minecraft:recipes/building_blocks/lapis_block": {
+    "criteria": {
+      "has_lapis_lazuli": "2026-01-12 22:47:05 +0000"
+    },
+    "done": true
+  },
+  "mini_blocks:recipes/tuff": {
+    "criteria": {
+      "has_item": "2026-01-12 22:52:55 +0000"
+    },
+    "done": true
+  },
+  "minecraft:recipes/building_blocks/tuff_brick_slab_from_tuff_stonecutting": {
+    "criteria": {
+      "has_tuff": "2026-01-12 22:52:55 +0000"
+    },
+    "done": true
+  },
+  "minecraft:recipes/building_blocks/tuff_stairs": {
+    "criteria": {
+      "has_tuff": "2026-01-12 22:52:55 +0000"
+    },
+    "done": true
+  },
+  "minecraft:recipes/building_blocks/tuff_bricks_from_tuff_stonecutting": {
+    "criteria": {
+      "has_tuff": "2026-01-12 22:52:55 +0000"
+    },
+    "done": true
+  },
+  "minecraft:recipes/building_blocks/tuff_slab_from_tuff_stonecutting": {
+    "criteria": {
+      "has_tuff": "2026-01-12 22:52:55 +0000"
+    },
+    "done": true
+  },
+  "minecraft:recipes/building_blocks/polished_tuff_stairs_from_tuff_stonecutting": {
+    "criteria": {
+      "has_tuff": "2026-01-12 22:52:55 +0000"
+    },
+    "done": true
+  },
+  "minecraft:recipes/decorations/tuff_wall": {
+    "criteria": {
+      "has_tuff": "2026-01-12 22:52:55 +0000"
+    },
+    "done": true
+  },
+  "minecraft:recipes/building_blocks/chiseled_tuff_bricks_from_tuff_stonecutting": {
+    "criteria": {
+      "has_tuff": "2026-01-12 22:52:55 +0000"
+    },
+    "done": true
+  },
+  "minecraft:recipes/building_blocks/polished_tuff_slab_from_tuff_stonecutting": {
+    "criteria": {
+      "has_tuff": "2026-01-12 22:52:55 +0000"
+    },
+    "done": true
+  },
+  "minecraft:recipes/building_blocks/polished_tuff": {
+    "criteria": {
+      "has_tuff": "2026-01-12 22:52:55 +0000"
+    },
+    "done": true
+  },
+  "minecraft:recipes/building_blocks/tuff_brick_stairs_from_tuff_stonecutting": {
+    "criteria": {
+      "has_tuff": "2026-01-12 22:52:55 +0000"
+    },
+    "done": true
+  },
+  "minecraft:recipes/decorations/tuff_brick_wall_from_tuff_stonecutting": {
+    "criteria": {
+      "has_tuff": "2026-01-12 22:52:55 +0000"
+    },
+    "done": true
+  },
+  "minecraft:recipes/building_blocks/polished_tuff_from_tuff_stonecutting": {
+    "criteria": {
+      "has_tuff": "2026-01-12 22:52:55 +0000"
+    },
+    "done": true
+  },
+  "minecraft:recipes/decorations/tuff_wall_from_tuff_stonecutting": {
+    "criteria": {
+      "has_tuff": "2026-01-12 22:52:55 +0000"
+    },
+    "done": true
+  },
+  "minecraft:recipes/building_blocks/tuff_stairs_from_tuff_stonecutting": {
+    "criteria": {
+      "has_tuff": "2026-01-12 22:52:55 +0000"
+    },
+    "done": true
+  },
+  "minecraft:recipes/building_blocks/tuff_slab": {
+    "criteria": {
+      "has_tuff": "2026-01-12 22:52:55 +0000"
+    },
+    "done": true
+  },
+  "minecraft:recipes/decorations/polished_tuff_wall_from_tuff_stonecutting": {
+    "criteria": {
+      "has_tuff": "2026-01-12 22:52:55 +0000"
+    },
+    "done": true
+  },
+  "minecraft:recipes/building_blocks/chiseled_tuff_from_tuff_stonecutting": {
+    "criteria": {
+      "has_tuff": "2026-01-12 22:52:55 +0000"
+    },
+    "done": true
+  },
+  "minecraft:recipes/misc/bone_meal": {
+    "criteria": {
+      "has_bone": "2026-01-12 23:06:26 +0000"
+    },
+    "done": true
+  },
+  "minecraft:recipes/building_blocks/muddy_mangrove_roots": {
+    "criteria": {
+      "has_mangrove_roots": "2026-01-12 23:06:47 +0000"
+    },
+    "done": true
+  },
+  "minecraft:recipes/building_blocks/mangrove_planks": {
+    "criteria": {
+      "has_logs": "2026-01-12 23:06:50 +0000"
+    },
+    "done": true
+  },
+  "mini_blocks:recipes/mangrove_log": {
+    "criteria": {
+      "has_item": "2026-01-12 23:06:50 +0000"
+    },
+    "done": true
+  },
+  "minecraft:recipes/building_blocks/mangrove_wood": {
+    "criteria": {
+      "has_log": "2026-01-12 23:06:50 +0000"
+    },
+    "done": true
+  },
+  "minecraft:recipes/redstone/mangrove_fence_gate": {
+    "criteria": {
+      "has_planks": "2026-01-12 23:07:58 +0000"
+    },
+    "done": true
+  },
+  "mini_blocks:recipes/mangrove_planks": {
+    "criteria": {
+      "has_item": "2026-01-12 23:07:58 +0000"
+    },
+    "done": true
+  },
+  "minecraft:recipes/redstone/mangrove_button": {
+    "criteria": {
+      "has_planks": "2026-01-12 23:07:58 +0000"
+    },
+    "done": true
+  },
+  "minecraft:recipes/decorations/mangrove_sign": {
+    "criteria": {
+      "has_planks": "2026-01-12 23:07:58 +0000"
+    },
+    "done": true
+  },
+  "minecraft:recipes/redstone/mangrove_trapdoor": {
+    "criteria": {
+      "has_planks": "2026-01-12 23:07:58 +0000"
+    },
+    "done": true
+  },
+  "minecraft:recipes/decorations/mangrove_fence": {
+    "criteria": {
+      "has_planks": "2026-01-12 23:07:58 +0000"
+    },
+    "done": true
+  },
+  "minecraft:recipes/redstone/mangrove_door": {
+    "criteria": {
+      "has_planks": "2026-01-12 23:07:58 +0000"
+    },
+    "done": true
+  },
+  "minecraft:recipes/redstone/mangrove_pressure_plate": {
+    "criteria": {
+      "has_planks": "2026-01-12 23:07:58 +0000"
+    },
+    "done": true
+  },
+  "minecraft:recipes/building_blocks/mangrove_slab": {
+    "criteria": {
+      "has_planks": "2026-01-12 23:07:58 +0000"
+    },
+    "done": true
+  },
+  "minecraft:recipes/building_blocks/mangrove_stairs": {
+    "criteria": {
+      "has_planks": "2026-01-12 23:07:58 +0000"
+    },
+    "done": true
+  },
+  "minecraft:recipes/decorations/torch": {
+    "criteria": {
+      "has_the_recipe": "2026-01-12 23:08:31 +0000"
+    },
+    "done": true
+  },
+  "mini_blocks:recipes/chest": {
+    "criteria": {
+      "has_item": "2026-01-12 23:12:50 +0000"
+    },
+    "done": true
+  },
+  "mini_blocks:recipes/furnace": {
+    "criteria": {
+      "has_item": "2026-01-12 23:17:17 +0000"
+    },
+    "done": true
+  },
+  "minecraft:recipes/decorations/smoker": {
+    "criteria": {
+      "has_furnace": "2026-01-12 23:17:17 +0000"
+    },
+    "done": true
+  },
+  "minecraft:recipes/decorations/smithing_table": {
+    "criteria": {
+      "has_iron_ingot": "2026-01-12 23:18:41 +0000"
+    },
+    "done": true
+  },
+  "minecraft:recipes/tools/iron_axe": {
+    "criteria": {
+      "has_iron_ingot": "2026-01-12 23:18:41 +0000"
+    },
+    "done": true
+  },
+  "minecraft:recipes/combat/iron_sword": {
+    "criteria": {
+      "has_iron_ingot": "2026-01-12 23:18:41 +0000"
+    },
+    "done": true
+  },
+  "minecraft:recipes/decorations/lantern": {
+    "criteria": {
+      "has_iron_ingot": "2026-01-12 23:18:41 +0000"
+    },
+    "done": true
+  },
+  "minecraft:recipes/misc/iron_nugget": {
+    "criteria": {
+      "has_iron_ingot": "2026-01-12 23:18:41 +0000"
+    },
+    "done": true
+  },
+  "minecraft:recipes/redstone/iron_trapdoor": {
+    "criteria": {
+      "has_iron_ingot": "2026-01-12 23:18:41 +0000"
+    },
+    "done": true
+  },
+  "minecraft:recipes/redstone/heavy_weighted_pressure_plate": {
+    "criteria": {
+      "has_iron_ingot": "2026-01-12 23:18:41 +0000"
+    },
+    "done": true
+  },
+  "minecraft:recipes/decorations/lodestone": {
+    "criteria": {
+      "has_iron_ingot": "2026-01-12 23:18:41 +0000"
+    },
+    "done": true
+  },
+  "minecraft:recipes/redstone/hopper": {
+    "criteria": {
+      "has_iron_ingot": "2026-01-12 23:18:41 +0000"
+    },
+    "done": true
+  },
+  "minecraft:recipes/decorations/iron_bars": {
+    "criteria": {
+      "has_iron_ingot": "2026-01-12 23:18:41 +0000"
+    },
+    "done": true
+  },
+  "minecraft:recipes/combat/iron_leggings": {
+    "criteria": {
+      "has_iron_ingot": "2026-01-12 23:18:41 +0000"
+    },
+    "done": true
+  },
+  "minecraft:story/smelt_iron": {
+    "criteria": {
+      "iron": "2026-01-12 23:18:41 +0000"
+    },
+    "done": true
+  },
+  "minecraft:recipes/misc/bucket": {
+    "criteria": {
+      "has_iron_ingot": "2026-01-12 23:18:41 +0000"
+    },
+    "done": true
+  },
+  "minecraft:recipes/tools/iron_shovel": {
+    "criteria": {
+      "has_iron_ingot": "2026-01-12 23:18:41 +0000"
+    },
+    "done": true
+  },
+  "minecraft:recipes/decorations/iron_chain": {
+    "criteria": {
+      "has_iron_ingot": "2026-01-12 23:18:41 +0000"
+    },
+    "done": true
+  },
+  "minecraft:recipes/combat/crossbow": {
+    "criteria": {
+      "has_iron_ingot": "2026-01-12 23:18:41 +0000"
+    },
+    "done": true
+  },
+  "minecraft:recipes/tools/iron_hoe": {
+    "criteria": {
+      "has_iron_ingot": "2026-01-12 23:18:41 +0000"
+    },
+    "done": true
+  },
+  "minecraft:recipes/building_blocks/iron_block": {
+    "criteria": {
+      "has_iron_ingot": "2026-01-12 23:18:41 +0000"
+    },
+    "done": true
+  },
+  "minecraft:recipes/combat/shield": {
+    "criteria": {
+      "has_iron_ingot": "2026-01-12 23:18:41 +0000"
+    },
+    "done": true
+  },
+  "minecraft:recipes/combat/iron_boots": {
+    "criteria": {
+      "has_iron_ingot": "2026-01-12 23:18:41 +0000"
+    },
+    "done": true
+  },
+  "minecraft:recipes/transportation/minecart": {
+    "criteria": {
+      "has_iron_ingot": "2026-01-12 23:18:41 +0000"
+    },
+    "done": true
+  },
+  "minecraft:recipes/combat/iron_chestplate": {
+    "criteria": {
+      "has_iron_ingot": "2026-01-12 23:18:41 +0000"
+    },
+    "done": true
+  },
+  "minecraft:recipes/tools/shears": {
+    "criteria": {
+      "has_iron_ingot": "2026-01-12 23:18:41 +0000"
+    },
+    "done": true
+  },
+  "minecraft:recipes/combat/iron_helmet": {
+    "criteria": {
+      "has_iron_ingot": "2026-01-12 23:18:41 +0000"
+    },
+    "done": true
+  },
+  "minecraft:recipes/redstone/iron_door": {
+    "criteria": {
+      "has_iron_ingot": "2026-01-12 23:18:41 +0000"
+    },
+    "done": true
+  },
+  "minecraft:recipes/tools/iron_pickaxe": {
+    "criteria": {
+      "has_iron_ingot": "2026-01-12 23:18:41 +0000"
+    },
+    "done": true
+  },
+  "minecraft:story/obtain_armor": {
+    "criteria": {
+      "iron_chestplate": "2026-01-12 23:20:05 +0000"
+    },
+    "done": true
+  },
+  "mini_blocks:recipes/jukebox": {
+    "criteria": {
+      "has_item": "2026-01-12 23:23:32 +0000"
+    },
+    "done": true
+  },
+  "minecraft:recipes/brewing/cauldron": {
+    "criteria": {
+      "has_water_bucket": "2026-01-12 23:37:28 +0000"
+    },
+    "done": true
+  },
+  "minecraft:husbandry/axolotl_in_a_bucket": {
+    "criteria": {
+      "axolotl_bucket": "2026-01-12 23:37:33 +0000"
+    },
+    "done": true
+  },
+  "mini_blocks:recipes/iron_block": {
+    "criteria": {
+      "has_item": "2026-01-12 23:49:43 +0000"
+    },
+    "done": true
+  },
+  "minecraft:recipes/decorations/anvil": {
+    "criteria": {
+      "has_iron_block": "2026-01-12 23:49:43 +0000"
+    },
+    "done": true
+  },
+  "minecraft:recipes/misc/iron_ingot_from_iron_block": {
+    "criteria": {
+      "has_iron_block": "2026-01-12 23:49:43 +0000"
+    },
+    "done": true
+  },
+  "minecraft:recipes/decorations/white_banner": {
+    "criteria": {
+      "has_white_wool": "2026-01-12 23:53:53 +0000"
+    },
+    "done": true
+  },
+  "minecraft:recipes/decorations/painting": {
+    "criteria": {
+      "has_wool": "2026-01-12 23:53:53 +0000"
+    },
+    "done": true
+  },
+  "minecraft:recipes/decorations/white_carpet": {
+    "criteria": {
+      "has_white_wool": "2026-01-12 23:53:53 +0000"
+    },
+    "done": true
+  },
+  "minecraft:recipes/decorations/white_bed": {
+    "criteria": {
+      "has_white_wool": "2026-01-12 23:53:53 +0000"
+    },
+    "done": true
+  },
+  "mini_blocks:recipes/wool": {
+    "criteria": {
+      "has_item": "2026-01-12 23:53:53 +0000"
+    },
+    "done": true
+  },
+  "tropicalfish:kob/orange/active": {
+    "criteria": {
+      "active": "2026-01-12 23:55:56 +0000"
+    },
+    "done": true
+  },
+  "tropicalfish:kob/purple/active": {
+    "criteria": {
+      "active": "2026-01-12 23:55:56 +0000"
+    },
+    "done": true
+  },
+  "tropicalfish:global": {
+    "criteria": {
+      "variant_white_red_blockfish": "2026-01-26 02:43:30 +0000",
+      "variant_white_red_betty": "2026-01-13 00:08:11 +0000",
+      "variant_light_blue_pink_spotty": "2026-01-26 02:34:06 +0000",
+      "variant_red_white_clayfish": "2026-01-26 02:43:52 +0000",
+      "variant_blue_lime_kob": "2026-01-26 02:33:36 +0000",
+      "variant_yellow_cyan_dasher": "2026-01-26 02:18:25 +0000",
+      "variant_yellow_white_spotty": "2026-01-26 02:33:51 +0000",
+      "variant_yellow_yellow_flopper": "2026-01-26 02:43:28 +0000",
+      "variant_red_gray_snooper": "2026-01-26 02:44:32 +0000",
+      "variant_pink_cyan_dasher": "2026-02-28 04:22:06 +0000",
+      "variant_white_red_kob": "2026-01-26 02:33:22 +0000",
+      "variant_gray_gray_flopper": "2026-01-13 00:04:17 +0000",
+      "variant_gray_orange_stripey": "2026-01-13 00:07:01 +0000",
+      "variant_white_orange_kob": "2026-01-12 23:55:56 +0000",
+      "variant_gray_blue_sunstreak": "2026-01-13 00:03:08 +0000",
+      "variant_lime_purple_clayfish": "2026-01-26 02:29:28 +0000"
+    },
+    "done": false
+  },
+  "tropicalfish:kob/magenta/active": {
+    "criteria": {
+      "active": "2026-01-12 23:55:56 +0000"
+    },
+    "done": true
+  },
+  "tropicalfish:kob/body_orange": {
+    "criteria": {
+      "variant_white": "2026-01-12 23:55:56 +0000"
+    },
+    "done": false
+  },
+  "tropicalfish:kob/cyan/active": {
+    "criteria": {
+      "active": "2026-01-12 23:55:56 +0000"
+    },
+    "done": true
+  },
+  "tropicalfish:kob/gray/active": {
+    "criteria": {
+      "active": "2026-01-12 23:55:56 +0000"
+    },
+    "done": true
+  },
+  "tropicalfish:kob/yellow/active": {
+    "criteria": {
+      "active": "2026-01-12 23:55:56 +0000"
+    },
+    "done": true
+  },
+  "tropicalfish:kob/light_gray/active": {
+    "criteria": {
+      "active": "2026-01-12 23:55:56 +0000"
+    },
+    "done": true
+  },
+  "tropicalfish:kob/black/active": {
+    "criteria": {
+      "active": "2026-01-12 23:55:56 +0000"
+    },
+    "done": true
+  },
+  "tropicalfish:kob/main": {
+    "criteria": {
+      "variant_white_red": "2026-01-26 02:33:22 +0000",
+      "variant_white_orange": "2026-01-12 23:55:56 +0000",
+      "variant_blue_lime": "2026-01-26 02:33:36 +0000"
+    },
+    "done": false
+  },
+  "tropicalfish:kob/red/active": {
+    "criteria": {
+      "active": "2026-01-12 23:55:56 +0000"
+    },
+    "done": true
+  },
+  "tropicalfish:kob/lime/active": {
+    "criteria": {
+      "active": "2026-01-12 23:55:56 +0000"
+    },
+    "done": true
+  },
+  "tropicalfish:kob/pink/active": {
+    "criteria": {
+      "active": "2026-01-12 23:55:56 +0000"
+    },
+    "done": true
+  },
+  "tropicalfish:kob/orange/pattern_white": {
+    "criteria": {
+      "variant_white": "2026-01-12 23:55:56 +0000"
+    },
+    "done": true
+  },
+  "tropicalfish:kob/light_blue/active": {
+    "criteria": {
+      "active": "2026-01-12 23:55:56 +0000"
+    },
+    "done": true
+  },
+  "minecraft:husbandry/tactical_fishing": {
+    "criteria": {
+      "tropical_fish_bucket": "2026-01-12 23:55:56 +0000"
+    },
+    "done": true
+  },
+  "tropicalfish:kob/blue/active": {
+    "criteria": {
+      "active": "2026-01-12 23:55:56 +0000"
+    },
+    "done": true
+  },
+  "tropicalfish:global_kob": {
+    "criteria": {
+      "variant_white_red": "2026-01-26 02:33:22 +0000",
+      "variant_white_orange": "2026-01-12 23:55:56 +0000",
+      "variant_blue_lime": "2026-01-26 02:33:36 +0000"
+    },
+    "done": false
+  },
+  "tropicalfish:kob/green/active": {
+    "criteria": {
+      "active": "2026-01-12 23:55:56 +0000"
+    },
+    "done": true
+  },
+  "tropicalfish:kob/brown/active": {
+    "criteria": {
+      "active": "2026-01-12 23:55:56 +0000"
+    },
+    "done": true
+  },
+  "tropicalfish:kob/white/active": {
+    "criteria": {
+      "active": "2026-01-12 23:55:56 +0000"
+    },
+    "done": true
+  },
+  "tropicalfish:sunstreak/lime/active": {
+    "criteria": {
+      "active": "2026-01-13 00:03:08 +0000"
+    },
+    "done": true
+  },
+  "tropicalfish:sunstreak/pink/active": {
+    "criteria": {
+      "active": "2026-01-13 00:03:08 +0000"
+    },
+    "done": true
+  },
+  "tropicalfish:sunstreak/purple/active": {
+    "criteria": {
+      "active": "2026-01-13 00:03:08 +0000"
+    },
+    "done": true
+  },
+  "tropicalfish:sunstreak/blue/active": {
+    "criteria": {
+      "active": "2026-01-13 00:03:08 +0000"
+    },
+    "done": true
+  },
+  "tropicalfish:sunstreak/black/active": {
+    "criteria": {
+      "active": "2026-01-13 00:03:08 +0000"
+    },
+    "done": true
+  },
+  "tropicalfish:sunstreak/light_gray/active": {
+    "criteria": {
+      "active": "2026-01-13 00:03:08 +0000"
+    },
+    "done": true
+  },
+  "tropicalfish:sunstreak/gray/active": {
+    "criteria": {
+      "active": "2026-01-13 00:03:08 +0000"
+    },
+    "done": true
+  },
+  "tropicalfish:global_sunstreak": {
+    "criteria": {
+      "variant_gray_blue": "2026-01-13 00:03:08 +0000"
+    },
+    "done": false
+  },
+  "tropicalfish:sunstreak/red/active": {
+    "criteria": {
+      "active": "2026-01-13 00:03:08 +0000"
+    },
+    "done": true
+  },
+  "tropicalfish:sunstreak/cyan/active": {
+    "criteria": {
+      "active": "2026-01-13 00:03:08 +0000"
+    },
+    "done": true
+  },
+  "tropicalfish:sunstreak/green/active": {
+    "criteria": {
+      "active": "2026-01-13 00:03:08 +0000"
+    },
+    "done": true
+  },
+  "tropicalfish:sunstreak/orange/active": {
+    "criteria": {
+      "active": "2026-01-13 00:03:08 +0000"
+    },
+    "done": true
+  },
+  "tropicalfish:sunstreak/brown/active": {
+    "criteria": {
+      "active": "2026-01-13 00:03:08 +0000"
+    },
+    "done": true
+  },
+  "tropicalfish:sunstreak/yellow/active": {
+    "criteria": {
+      "active": "2026-01-13 00:03:08 +0000"
+    },
+    "done": true
+  },
+  "tropicalfish:sunstreak/main": {
+    "criteria": {
+      "variant_gray_blue": "2026-01-13 00:03:08 +0000"
+    },
+    "done": false
+  },
+  "tropicalfish:sunstreak/blue/pattern_gray": {
+    "criteria": {
+      "variant_gray": "2026-01-13 00:03:08 +0000"
+    },
+    "done": true
+  },
+  "tropicalfish:sunstreak/light_blue/active": {
+    "criteria": {
+      "active": "2026-01-13 00:03:08 +0000"
+    },
+    "done": true
+  },
+  "tropicalfish:sunstreak/magenta/active": {
+    "criteria": {
+      "active": "2026-01-13 00:03:08 +0000"
+    },
+    "done": true
+  },
+  "tropicalfish:sunstreak/white/active": {
+    "criteria": {
+      "active": "2026-01-13 00:03:08 +0000"
+    },
+    "done": true
+  },
+  "tropicalfish:sunstreak/body_blue": {
+    "criteria": {
+      "variant_gray": "2026-01-13 00:03:08 +0000"
+    },
+    "done": false
+  },
+  "tropicalfish:flopper/black/active": {
+    "criteria": {
+      "active": "2026-01-13 00:04:17 +0000"
+    },
+    "done": true
+  },
+  "tropicalfish:flopper/body_gray": {
+    "criteria": {
+      "variant_gray": "2026-01-13 00:04:17 +0000"
+    },
+    "done": false
+  },
+  "tropicalfish:flopper/light_gray/active": {
+    "criteria": {
+      "active": "2026-01-13 00:04:17 +0000"
+    },
+    "done": true
+  },
+  "tropicalfish:flopper/lime/active": {
+    "criteria": {
+      "active": "2026-01-13 00:04:17 +0000"
+    },
+    "done": true
+  },
+  "tropicalfish:global_flopper": {
+    "criteria": {
+      "variant_yellow_yellow": "2026-01-26 02:43:28 +0000",
+      "variant_gray_gray": "2026-01-13 00:04:17 +0000"
+    },
+    "done": false
+  },
+  "tropicalfish:flopper/blue/active": {
+    "criteria": {
+      "active": "2026-01-13 00:04:17 +0000"
+    },
+    "done": true
+  },
+  "tropicalfish:flopper/light_blue/active": {
+    "criteria": {
+      "active": "2026-01-13 00:04:17 +0000"
+    },
+    "done": true
+  },
+  "tropicalfish:flopper/red/active": {
+    "criteria": {
+      "active": "2026-01-13 00:04:17 +0000"
+    },
+    "done": true
+  },
+  "tropicalfish:flopper/yellow/active": {
+    "criteria": {
+      "active": "2026-01-13 00:04:17 +0000"
+    },
+    "done": true
+  },
+  "tropicalfish:flopper/white/active": {
+    "criteria": {
+      "active": "2026-01-13 00:04:17 +0000"
+    },
+    "done": true
+  },
+  "tropicalfish:flopper/gray/active": {
+    "criteria": {
+      "active": "2026-01-13 00:04:17 +0000"
+    },
+    "done": true
+  },
+  "tropicalfish:flopper/orange/active": {
+    "criteria": {
+      "active": "2026-01-13 00:04:17 +0000"
+    },
+    "done": true
+  },
+  "tropicalfish:flopper/pink/active": {
+    "criteria": {
+      "active": "2026-01-13 00:04:17 +0000"
+    },
+    "done": true
+  },
+  "tropicalfish:flopper/brown/active": {
+    "criteria": {
+      "active": "2026-01-13 00:04:17 +0000"
+    },
+    "done": true
+  },
+  "tropicalfish:flopper/gray/pattern_gray": {
+    "criteria": {
+      "variant_gray": "2026-01-13 00:04:17 +0000"
+    },
+    "done": true
+  },
+  "tropicalfish:flopper/magenta/active": {
+    "criteria": {
+      "active": "2026-01-13 00:04:17 +0000"
+    },
+    "done": true
+  },
+  "tropicalfish:flopper/green/active": {
+    "criteria": {
+      "active": "2026-01-13 00:04:17 +0000"
+    },
+    "done": true
+  },
+  "tropicalfish:flopper/main": {
+    "criteria": {
+      "variant_yellow_yellow": "2026-01-26 02:43:28 +0000",
+      "variant_gray_gray": "2026-01-13 00:04:17 +0000"
+    },
+    "done": false
+  },
+  "tropicalfish:flopper/cyan/active": {
+    "criteria": {
+      "active": "2026-01-13 00:04:17 +0000"
+    },
+    "done": true
+  },
+  "tropicalfish:flopper/purple/active": {
+    "criteria": {
+      "active": "2026-01-13 00:04:17 +0000"
+    },
+    "done": true
+  },
+  "tropicalfish:stripey/gray/active": {
+    "criteria": {
+      "active": "2026-01-13 00:07:01 +0000"
+    },
+    "done": true
+  },
+  "tropicalfish:stripey/main": {
+    "criteria": {
+      "variant_gray_orange": "2026-01-13 00:07:01 +0000"
+    },
+    "done": false
+  },
+  "tropicalfish:stripey/orange/active": {
+    "criteria": {
+      "active": "2026-01-13 00:07:01 +0000"
+    },
+    "done": true
+  },
+  "tropicalfish:stripey/purple/active": {
+    "criteria": {
+      "active": "2026-01-13 00:07:01 +0000"
+    },
+    "done": true
+  },
+  "tropicalfish:stripey/white/active": {
+    "criteria": {
+      "active": "2026-01-13 00:07:01 +0000"
+    },
+    "done": true
+  },
+  "tropicalfish:stripey/red/active": {
+    "criteria": {
+      "active": "2026-01-13 00:07:01 +0000"
+    },
+    "done": true
+  },
+  "tropicalfish:stripey/yellow/active": {
+    "criteria": {
+      "active": "2026-01-13 00:07:01 +0000"
+    },
+    "done": true
+  },
+  "tropicalfish:stripey/cyan/active": {
+    "criteria": {
+      "active": "2026-01-13 00:07:01 +0000"
+    },
+    "done": true
+  },
+  "tropicalfish:stripey/lime/active": {
+    "criteria": {
+      "active": "2026-01-13 00:07:01 +0000"
+    },
+    "done": true
+  },
+  "tropicalfish:stripey/orange/pattern_gray": {
+    "criteria": {
+      "variant_gray": "2026-01-13 00:07:01 +0000"
+    },
+    "done": true
+  },
+  "tropicalfish:stripey/light_blue/active": {
+    "criteria": {
+      "active": "2026-01-13 00:07:01 +0000"
+    },
+    "done": true
+  },
+  "tropicalfish:stripey/magenta/active": {
+    "criteria": {
+      "active": "2026-01-13 00:07:01 +0000"
+    },
+    "done": true
+  },
+  "tropicalfish:stripey/black/active": {
+    "criteria": {
+      "active": "2026-01-13 00:07:01 +0000"
+    },
+    "done": true
+  },
+  "tropicalfish:global_stripey": {
+    "criteria": {
+      "variant_gray_orange": "2026-01-13 00:07:01 +0000"
+    },
+    "done": false
+  },
+  "tropicalfish:stripey/blue/active": {
+    "criteria": {
+      "active": "2026-01-13 00:07:01 +0000"
+    },
+    "done": true
+  },
+  "tropicalfish:stripey/light_gray/active": {
+    "criteria": {
+      "active": "2026-01-13 00:07:01 +0000"
+    },
+    "done": true
+  },
+  "tropicalfish:stripey/pink/active": {
+    "criteria": {
+      "active": "2026-01-13 00:07:01 +0000"
+    },
+    "done": true
+  },
+  "tropicalfish:stripey/brown/active": {
+    "criteria": {
+      "active": "2026-01-13 00:07:01 +0000"
+    },
+    "done": true
+  },
+  "tropicalfish:stripey/green/active": {
+    "criteria": {
+      "active": "2026-01-13 00:07:01 +0000"
+    },
+    "done": true
+  },
+  "tropicalfish:stripey/body_orange": {
+    "criteria": {
+      "variant_gray": "2026-01-13 00:07:01 +0000"
+    },
+    "done": false
+  },
+  "tropicalfish:betty/brown/active": {
+    "criteria": {
+      "active": "2026-01-13 00:08:11 +0000"
+    },
+    "done": true
+  },
+  "tropicalfish:betty/white/active": {
+    "criteria": {
+      "active": "2026-01-13 00:08:11 +0000"
+    },
+    "done": true
+  },
+  "tropicalfish:betty/main": {
+    "criteria": {
+      "variant_white_red": "2026-01-13 00:08:11 +0000"
+    },
+    "done": false
+  },
+  "tropicalfish:betty/magenta/active": {
+    "criteria": {
+      "active": "2026-01-13 00:08:11 +0000"
+    },
+    "done": true
+  },
+  "tropicalfish:betty/cyan/active": {
+    "criteria": {
+      "active": "2026-01-13 00:08:11 +0000"
+    },
+    "done": true
+  },
+  "tropicalfish:betty/pink/active": {
+    "criteria": {
+      "active": "2026-01-13 00:08:11 +0000"
+    },
+    "done": true
+  },
+  "tropicalfish:betty/red/active": {
+    "criteria": {
+      "active": "2026-01-13 00:08:11 +0000"
+    },
+    "done": true
+  },
+  "tropicalfish:betty/green/active": {
+    "criteria": {
+      "active": "2026-01-13 00:08:11 +0000"
+    },
+    "done": true
+  },
+  "tropicalfish:betty/purple/active": {
+    "criteria": {
+      "active": "2026-01-13 00:08:11 +0000"
+    },
+    "done": true
+  },
+  "tropicalfish:betty/orange/active": {
+    "criteria": {
+      "active": "2026-01-13 00:08:11 +0000"
+    },
+    "done": true
+  },
+  "tropicalfish:betty/yellow/active": {
+    "criteria": {
+      "active": "2026-01-13 00:08:11 +0000"
+    },
+    "done": true
+  },
+  "tropicalfish:global_betty": {
+    "criteria": {
+      "variant_white_red": "2026-01-13 00:08:11 +0000"
+    },
+    "done": false
+  },
+  "tropicalfish:betty/blue/active": {
+    "criteria": {
+      "active": "2026-01-13 00:08:11 +0000"
+    },
+    "done": true
+  },
+  "tropicalfish:betty/gray/active": {
+    "criteria": {
+      "active": "2026-01-13 00:08:11 +0000"
+    },
+    "done": true
+  },
+  "tropicalfish:betty/light_gray/active": {
+    "criteria": {
+      "active": "2026-01-13 00:08:11 +0000"
+    },
+    "done": true
+  },
+  "tropicalfish:betty/body_red": {
+    "criteria": {
+      "variant_white": "2026-01-13 00:08:11 +0000"
+    },
+    "done": false
+  },
+  "tropicalfish:betty/red/pattern_white": {
+    "criteria": {
+      "variant_white": "2026-01-13 00:08:11 +0000"
+    },
+    "done": true
+  },
+  "tropicalfish:betty/lime/active": {
+    "criteria": {
+      "active": "2026-01-13 00:08:11 +0000"
+    },
+    "done": true
+  },
+  "tropicalfish:betty/black/active": {
+    "criteria": {
+      "active": "2026-01-13 00:08:11 +0000"
+    },
+    "done": true
+  },
+  "tropicalfish:betty/light_blue/active": {
+    "criteria": {
+      "active": "2026-01-13 00:08:11 +0000"
+    },
+    "done": true
+  },
+  "minecraft:adventure/sleep_in_bed": {
+    "criteria": {
+      "slept_in_bed": "2026-01-13 00:13:31 +0000"
+    },
+    "done": true
+  },
+  "mini_blocks:recipes/sand": {
+    "criteria": {
+      "has_item": "2026-01-13 00:17:19 +0000"
+    },
+    "done": true
+  },
+  "minecraft:recipes/building_blocks/sandstone": {
+    "criteria": {
+      "has_sand": "2026-01-13 00:17:19 +0000"
+    },
+    "done": true
+  },
+  "minecraft:recipes/building_blocks/glass": {
+    "criteria": {
+      "has_smelts_to_glass": "2026-01-13 00:17:19 +0000"
+    },
+    "done": true
+  },
+  "minecraft:recipes/brewing/glass_bottle": {
+    "criteria": {
+      "has_glass": "2026-01-13 00:19:07 +0000"
+    },
+    "done": true
+  },
+  "minecraft:recipes/building_blocks/pink_stained_glass": {
+    "criteria": {
+      "has_glass": "2026-01-13 00:19:07 +0000"
+    },
+    "done": true
+  },
+  "minecraft:recipes/building_blocks/blue_stained_glass": {
+    "criteria": {
+      "has_glass": "2026-01-13 00:19:07 +0000"
+    },
+    "done": true
+  },
+  "minecraft:recipes/building_blocks/brown_stained_glass": {
+    "criteria": {
+      "has_glass": "2026-01-13 00:19:07 +0000"
+    },
+    "done": true
+  },
+  "minecraft:recipes/building_blocks/cyan_stained_glass": {
+    "criteria": {
+      "has_glass": "2026-01-13 00:19:07 +0000"
+    },
+    "done": true
+  },
+  "minecraft:recipes/decorations/glass_pane": {
+    "criteria": {
+      "has_glass": "2026-01-13 00:19:07 +0000"
+    },
+    "done": true
+  },
+  "minecraft:recipes/building_blocks/magenta_stained_glass": {
+    "criteria": {
+      "has_glass": "2026-01-13 00:19:07 +0000"
+    },
+    "done": true
+  },
+  "minecraft:recipes/building_blocks/purple_stained_glass": {
+    "criteria": {
+      "has_glass": "2026-01-13 00:19:07 +0000"
+    },
+    "done": true
+  },
+  "minecraft:recipes/building_blocks/orange_stained_glass": {
+    "criteria": {
+      "has_glass": "2026-01-13 00:19:07 +0000"
+    },
+    "done": true
+  },
+  "minecraft:recipes/building_blocks/light_blue_stained_glass": {
+    "criteria": {
+      "has_glass": "2026-01-13 00:19:07 +0000"
+    },
+    "done": true
+  },
+  "minecraft:recipes/building_blocks/white_stained_glass": {
+    "criteria": {
+      "has_glass": "2026-01-13 00:19:07 +0000"
+    },
+    "done": true
+  },
+  "minecraft:recipes/building_blocks/light_gray_stained_glass": {
+    "criteria": {
+      "has_glass": "2026-01-13 00:19:07 +0000"
+    },
+    "done": true
+  },
+  "minecraft:recipes/building_blocks/red_stained_glass": {
+    "criteria": {
+      "has_glass": "2026-01-13 00:19:07 +0000"
+    },
+    "done": true
+  },
+  "minecraft:recipes/building_blocks/green_stained_glass": {
+    "criteria": {
+      "has_glass": "2026-01-13 00:19:07 +0000"
+    },
+    "done": true
+  },
+  "minecraft:recipes/building_blocks/black_stained_glass": {
+    "criteria": {
+      "has_glass": "2026-01-13 00:19:07 +0000"
+    },
+    "done": true
+  },
+  "minecraft:recipes/building_blocks/gray_stained_glass": {
+    "criteria": {
+      "has_glass": "2026-01-13 00:19:07 +0000"
+    },
+    "done": true
+  },
+  "minecraft:recipes/building_blocks/yellow_stained_glass": {
+    "criteria": {
+      "has_glass": "2026-01-13 00:19:07 +0000"
+    },
+    "done": true
+  },
+  "minecraft:recipes/building_blocks/lime_stained_glass": {
+    "criteria": {
+      "has_glass": "2026-01-13 00:19:07 +0000"
+    },
+    "done": true
+  },
+  "minecraft:recipes/decorations/soul_torch": {
+    "criteria": {
+      "has_soul_sand": "2026-01-13 00:27:23 +0000"
+    },
+    "done": true
+  },
+  "minecraft:recipes/decorations/soul_campfire": {
+    "criteria": {
+      "has_soul_sand": "2026-01-13 00:27:23 +0000"
+    },
+    "done": true
+  },
+  "mini_blocks:recipes/soul_sand": {
+    "criteria": {
+      "has_item": "2026-01-13 00:27:23 +0000"
+    },
+    "done": true
+  },
+  "minecraft:recipes/redstone/copper_trapdoor": {
+    "criteria": {
+      "has_copper_ingot": "2026-01-13 00:51:19 +0000"
+    },
+    "done": true
+  },
+  "minecraft:recipes/decorations/copper_chain": {
+    "criteria": {
+      "has_copper_ingot": "2026-01-13 00:51:19 +0000"
+    },
+    "done": true
+  },
+  "minecraft:recipes/tools/brush": {
+    "criteria": {
+      "has_copper_ingot": "2026-01-13 00:51:19 +0000"
+    },
+    "done": true
+  },
+  "minecraft:recipes/combat/copper_leggings": {
+    "criteria": {
+      "has_copper_ingot": "2026-01-13 00:51:19 +0000"
+    },
+    "done": true
+  },
+  "minecraft:recipes/misc/copper_nugget": {
+    "criteria": {
+      "has_copper_ingot": "2026-01-13 00:51:19 +0000"
+    },
+    "done": true
+  },
+  "minecraft:recipes/combat/copper_boots": {
+    "criteria": {
+      "has_copper_ingot": "2026-01-13 00:51:19 +0000"
+    },
+    "done": true
+  },
+  "minecraft:recipes/building_blocks/copper_block": {
+    "criteria": {
+      "has_copper_ingot": "2026-01-13 00:51:19 +0000"
+    },
+    "done": true
+  },
+  "minecraft:recipes/combat/copper_helmet": {
+    "criteria": {
+      "has_copper_ingot": "2026-01-13 00:51:19 +0000"
+    },
+    "done": true
+  },
+  "minecraft:recipes/decorations/copper_bars": {
+    "criteria": {
+      "has_copper_ingot": "2026-01-13 00:51:19 +0000"
+    },
+    "done": true
+  },
+  "minecraft:recipes/tools/copper_axe": {
+    "criteria": {
+      "has_copper_ingot": "2026-01-13 00:51:19 +0000"
+    },
+    "done": true
+  },
+  "minecraft:recipes/redstone/lightning_rod": {
+    "criteria": {
+      "has_copper_ingot": "2026-01-13 00:51:19 +0000"
+    },
+    "done": true
+  },
+  "minecraft:recipes/tools/copper_pickaxe": {
+    "criteria": {
+      "has_copper_ingot": "2026-01-13 00:51:19 +0000"
+    },
+    "done": true
+  },
+  "minecraft:recipes/combat/copper_sword": {
+    "criteria": {
+      "has_copper_ingot": "2026-01-13 00:51:19 +0000"
+    },
+    "done": true
+  },
+  "minecraft:recipes/tools/copper_hoe": {
+    "criteria": {
+      "has_copper_ingot": "2026-01-13 00:51:19 +0000"
+    },
+    "done": true
+  },
+  "minecraft:recipes/tools/copper_shovel": {
+    "criteria": {
+      "has_copper_ingot": "2026-01-13 00:51:19 +0000"
+    },
+    "done": true
+  },
+  "minecraft:recipes/redstone/copper_door": {
+    "criteria": {
+      "has_copper_ingot": "2026-01-13 00:51:19 +0000"
+    },
+    "done": true
+  },
+  "minecraft:recipes/combat/copper_chestplate": {
+    "criteria": {
+      "has_copper_ingot": "2026-01-13 00:51:19 +0000"
+    },
+    "done": true
+  },
+  "minecraft:recipes/misc/copper_ingot": {
+    "criteria": {
+      "has_copper_block": "2026-01-13 01:05:58 +0000"
+    },
+    "done": true
+  },
+  "minecraft:recipes/building_blocks/waxed_copper_block_from_honeycomb": {
+    "criteria": {
+      "has_copper_block": "2026-01-13 01:05:58 +0000"
+    },
+    "done": true
+  },
+  "minecraft:recipes/building_blocks/copper_grate": {
+    "criteria": {
+      "has_copper_block": "2026-01-13 01:05:58 +0000"
+    },
+    "done": true
+  },
+  "minecraft:recipes/building_blocks/cut_copper_stairs_from_copper_block_stonecutting": {
+    "criteria": {
+      "has_copper_block": "2026-01-13 01:05:58 +0000"
+    },
+    "done": true
+  },
+  "minecraft:recipes/building_blocks/cut_copper_from_copper_block_stonecutting": {
+    "criteria": {
+      "has_copper_block": "2026-01-13 01:05:58 +0000"
+    },
+    "done": true
+  },
+  "minecraft:recipes/redstone/copper_bulb": {
+    "criteria": {
+      "has_copper_block": "2026-01-13 01:05:58 +0000"
+    },
+    "done": true
+  },
+  "minecraft:recipes/building_blocks/cut_copper_slab_from_copper_block_stonecutting": {
+    "criteria": {
+      "has_copper_block": "2026-01-13 01:05:58 +0000"
+    },
+    "done": true
+  },
+  "minecraft:recipes/building_blocks/copper_grate_from_copper_block_stonecutting": {
+    "criteria": {
+      "has_copper_block": "2026-01-13 01:05:58 +0000"
+    },
+    "done": true
+  },
+  "minecraft:recipes/building_blocks/cut_copper": {
+    "criteria": {
+      "has_copper_block": "2026-01-13 01:05:58 +0000"
+    },
+    "done": true
+  },
+  "minecraft:recipes/building_blocks/chiseled_copper_from_copper_block_stonecutting": {
+    "criteria": {
+      "has_copper_block": "2026-01-13 01:05:58 +0000"
+    },
+    "done": true
+  },
+  "minecraft:recipes/misc/bone_meal_from_bone_block": {
+    "criteria": {
+      "has_bone_block": "2026-01-13 01:08:24 +0000"
+    },
+    "done": true
+  },
+  "mini_blocks:recipes/birch_log": {
+    "criteria": {
+      "has_item": "2026-01-13 01:08:24 +0000"
+    },
+    "done": true
+  },
+  "mini_blocks:recipes/bone_block": {
+    "criteria": {
+      "has_item": "2026-01-13 01:08:24 +0000"
+    },
+    "done": true
+  },
+  "minecraft:recipes/building_blocks/birch_wood": {
+    "criteria": {
+      "has_log": "2026-01-13 01:08:24 +0000"
+    },
+    "done": true
+  },
+  "minecraft:recipes/building_blocks/birch_planks": {
+    "criteria": {
+      "has_logs": "2026-01-13 01:08:24 +0000"
+    },
+    "done": true
+  },
+  "minecraft:recipes/food/cookie": {
+    "criteria": {
+      "has_cocoa": "2026-01-13 01:09:21 +0000"
+    },
+    "done": true
+  },
+  "minecraft:recipes/misc/brown_dye": {
+    "criteria": {
+      "has_cocoa_beans": "2026-01-13 01:09:21 +0000"
+    },
+    "done": true
+  },
+  "minecraft:recipes/decorations/shulker_box": {
+    "criteria": {
+      "has_shulker_shell": "2026-01-13 01:09:55 +0000"
+    },
+    "done": true
+  },
+  "tropicalfish:dasher/light_blue/active": {
+    "criteria": {
+      "active": "2026-01-26 02:18:25 +0000"
+    },
+    "done": true
+  },
+  "tropicalfish:dasher/cyan/active": {
+    "criteria": {
+      "active": "2026-01-26 02:18:25 +0000"
+    },
+    "done": true
+  },
+  "tropicalfish:dasher/yellow/active": {
+    "criteria": {
+      "active": "2026-01-26 02:18:25 +0000"
+    },
+    "done": true
+  },
+  "tropicalfish:dasher/gray/active": {
+    "criteria": {
+      "active": "2026-01-26 02:18:25 +0000"
+    },
+    "done": true
+  },
+  "tropicalfish:dasher/purple/active": {
+    "criteria": {
+      "active": "2026-01-26 02:18:25 +0000"
+    },
+    "done": true
+  },
+  "tropicalfish:dasher/magenta/active": {
+    "criteria": {
+      "active": "2026-01-26 02:18:25 +0000"
+    },
+    "done": true
+  },
+  "tropicalfish:dasher/green/active": {
+    "criteria": {
+      "active": "2026-01-26 02:18:25 +0000"
+    },
+    "done": true
+  },
+  "tropicalfish:dasher/white/active": {
+    "criteria": {
+      "active": "2026-01-26 02:18:25 +0000"
+    },
+    "done": true
+  },
+  "tropicalfish:dasher/red/active": {
+    "criteria": {
+      "active": "2026-01-26 02:18:25 +0000"
+    },
+    "done": true
+  },
+  "tropicalfish:dasher/brown/active": {
+    "criteria": {
+      "active": "2026-01-26 02:18:25 +0000"
+    },
+    "done": true
+  },
+  "tropicalfish:dasher/cyan/pattern_yellow": {
+    "criteria": {
+      "variant_yellow": "2026-01-26 02:18:25 +0000"
+    },
+    "done": true
+  },
+  "tropicalfish:dasher/lime/active": {
+    "criteria": {
+      "active": "2026-01-26 02:18:25 +0000"
+    },
+    "done": true
+  },
+  "tropicalfish:dasher/pink/active": {
+    "criteria": {
+      "active": "2026-01-26 02:18:25 +0000"
+    },
+    "done": true
+  },
+  "tropicalfish:dasher/blue/active": {
+    "criteria": {
+      "active": "2026-01-26 02:18:25 +0000"
+    },
+    "done": true
+  },
+  "tropicalfish:dasher/black/active": {
+    "criteria": {
+      "active": "2026-01-26 02:18:25 +0000"
+    },
+    "done": true
+  },
+  "tropicalfish:global_dasher": {
+    "criteria": {
+      "variant_yellow_cyan": "2026-01-26 02:18:25 +0000",
+      "variant_pink_cyan": "2026-02-28 04:22:06 +0000"
+    },
+    "done": false
+  },
+  "tropicalfish:dasher/body_cyan": {
+    "criteria": {
+      "variant_pink": "2026-02-28 04:22:06 +0000",
+      "variant_yellow": "2026-01-26 02:18:25 +0000"
+    },
+    "done": false
+  },
+  "tropicalfish:dasher/main": {
+    "criteria": {
+      "variant_yellow_cyan": "2026-01-26 02:18:25 +0000",
+      "variant_pink_cyan": "2026-02-28 04:22:06 +0000"
+    },
+    "done": false
+  },
+  "tropicalfish:dasher/light_gray/active": {
+    "criteria": {
+      "active": "2026-01-26 02:18:25 +0000"
+    },
+    "done": true
+  },
+  "tropicalfish:dasher/orange/active": {
+    "criteria": {
+      "active": "2026-01-26 02:18:25 +0000"
+    },
+    "done": true
+  },
+  "tropicalfish:global_clayfish": {
+    "criteria": {
+      "variant_lime_purple": "2026-01-26 02:29:28 +0000",
+      "variant_red_white": "2026-01-26 02:43:52 +0000"
+    },
+    "done": false
+  },
+  "tropicalfish:clayfish/black/active": {
+    "criteria": {
+      "active": "2026-01-26 02:29:28 +0000"
+    },
+    "done": true
+  },
+  "tropicalfish:clayfish/lime/active": {
+    "criteria": {
+      "active": "2026-01-26 02:29:28 +0000"
+    },
+    "done": true
+  },
+  "tropicalfish:clayfish/gray/active": {
+    "criteria": {
+      "active": "2026-01-26 02:29:28 +0000"
+    },
+    "done": true
+  },
+  "tropicalfish:clayfish/light_blue/active": {
+    "criteria": {
+      "active": "2026-01-26 02:29:28 +0000"
+    },
+    "done": true
+  },
+  "tropicalfish:clayfish/cyan/active": {
+    "criteria": {
+      "active": "2026-01-26 02:29:28 +0000"
+    },
+    "done": true
+  },
+  "tropicalfish:clayfish/light_gray/active": {
+    "criteria": {
+      "active": "2026-01-26 02:29:28 +0000"
+    },
+    "done": true
+  },
+  "tropicalfish:clayfish/yellow/active": {
+    "criteria": {
+      "active": "2026-01-26 02:29:28 +0000"
+    },
+    "done": true
+  },
+  "tropicalfish:clayfish/pink/active": {
+    "criteria": {
+      "active": "2026-01-26 02:29:28 +0000"
+    },
+    "done": true
+  },
+  "tropicalfish:clayfish/orange/active": {
+    "criteria": {
+      "active": "2026-01-26 02:29:28 +0000"
+    },
+    "done": true
+  },
+  "tropicalfish:clayfish/magenta/active": {
+    "criteria": {
+      "active": "2026-01-26 02:29:28 +0000"
+    },
+    "done": true
+  },
+  "tropicalfish:clayfish/main": {
+    "criteria": {
+      "variant_lime_purple": "2026-01-26 02:29:28 +0000",
+      "variant_red_white": "2026-01-26 02:43:52 +0000"
+    },
+    "done": false
+  },
+  "tropicalfish:clayfish/red/active": {
+    "criteria": {
+      "active": "2026-01-26 02:29:28 +0000"
+    },
+    "done": true
+  },
+  "tropicalfish:clayfish/white/active": {
+    "criteria": {
+      "active": "2026-01-26 02:29:28 +0000"
+    },
+    "done": true
+  },
+  "tropicalfish:clayfish/body_purple": {
+    "criteria": {
+      "variant_lime": "2026-01-26 02:29:28 +0000"
+    },
+    "done": false
+  },
+  "tropicalfish:clayfish/purple/pattern_lime": {
+    "criteria": {
+      "variant_lime": "2026-01-26 02:29:28 +0000"
+    },
+    "done": true
+  },
+  "tropicalfish:clayfish/purple/active": {
+    "criteria": {
+      "active": "2026-01-26 02:29:28 +0000"
+    },
+    "done": true
+  },
+  "tropicalfish:clayfish/green/active": {
+    "criteria": {
+      "active": "2026-01-26 02:29:28 +0000"
+    },
+    "done": true
+  },
+  "tropicalfish:clayfish/blue/active": {
+    "criteria": {
+      "active": "2026-01-26 02:29:28 +0000"
+    },
+    "done": true
+  },
+  "tropicalfish:clayfish/brown/active": {
+    "criteria": {
+      "active": "2026-01-26 02:29:28 +0000"
+    },
+    "done": true
+  },
+  "tropicalfish:kob/body_red": {
+    "criteria": {
+      "variant_white": "2026-01-26 02:33:22 +0000"
+    },
+    "done": false
+  },
+  "tropicalfish:kob/red/pattern_white": {
+    "criteria": {
+      "variant_white": "2026-01-26 02:33:22 +0000"
+    },
+    "done": true
+  },
+  "tropicalfish:kob/body_lime": {
+    "criteria": {
+      "variant_blue": "2026-01-26 02:33:36 +0000"
+    },
+    "done": false
+  },
+  "tropicalfish:kob/lime/pattern_blue": {
+    "criteria": {
+      "variant_blue": "2026-01-26 02:33:36 +0000"
+    },
+    "done": true
+  },
+  "tropicalfish:spotty/body_white": {
+    "criteria": {
+      "variant_yellow": "2026-01-26 02:33:51 +0000"
+    },
+    "done": false
+  },
+  "tropicalfish:spotty/white/pattern_yellow": {
+    "criteria": {
+      "variant_yellow": "2026-01-26 02:33:51 +0000"
+    },
+    "done": true
+  },
+  "tropicalfish:spotty/red/active": {
+    "criteria": {
+      "active": "2026-01-26 02:33:51 +0000"
+    },
+    "done": true
+  },
+  "tropicalfish:spotty/light_blue/active": {
+    "criteria": {
+      "active": "2026-01-26 02:33:51 +0000"
+    },
+    "done": true
+  },
+  "tropicalfish:spotty/white/active": {
+    "criteria": {
+      "active": "2026-01-26 02:33:51 +0000"
+    },
+    "done": true
+  },
+  "tropicalfish:spotty/light_gray/active": {
+    "criteria": {
+      "active": "2026-01-26 02:33:51 +0000"
+    },
+    "done": true
+  },
+  "tropicalfish:spotty/green/active": {
+    "criteria": {
+      "active": "2026-01-26 02:33:51 +0000"
+    },
+    "done": true
+  },
+  "tropicalfish:global_spotty": {
+    "criteria": {
+      "variant_light_blue_pink": "2026-01-26 02:34:06 +0000",
+      "variant_yellow_white": "2026-01-26 02:33:51 +0000"
+    },
+    "done": false
+  },
+  "tropicalfish:spotty/pink/active": {
+    "criteria": {
+      "active": "2026-01-26 02:33:51 +0000"
+    },
+    "done": true
+  },
+  "tropicalfish:spotty/brown/active": {
+    "criteria": {
+      "active": "2026-01-26 02:33:51 +0000"
+    },
+    "done": true
+  },
+  "tropicalfish:spotty/cyan/active": {
+    "criteria": {
+      "active": "2026-01-26 02:33:51 +0000"
+    },
+    "done": true
+  },
+  "tropicalfish:spotty/blue/active": {
+    "criteria": {
+      "active": "2026-01-26 02:33:51 +0000"
+    },
+    "done": true
+  },
+  "tropicalfish:spotty/yellow/active": {
+    "criteria": {
+      "active": "2026-01-26 02:33:51 +0000"
+    },
+    "done": true
+  },
+  "tropicalfish:spotty/purple/active": {
+    "criteria": {
+      "active": "2026-01-26 02:33:51 +0000"
+    },
+    "done": true
+  },
+  "tropicalfish:spotty/black/active": {
+    "criteria": {
+      "active": "2026-01-26 02:33:51 +0000"
+    },
+    "done": true
+  },
+  "tropicalfish:spotty/orange/active": {
+    "criteria": {
+      "active": "2026-01-26 02:33:51 +0000"
+    },
+    "done": true
+  },
+  "tropicalfish:spotty/magenta/active": {
+    "criteria": {
+      "active": "2026-01-26 02:33:51 +0000"
+    },
+    "done": true
+  },
+  "tropicalfish:spotty/gray/active": {
+    "criteria": {
+      "active": "2026-01-26 02:33:51 +0000"
+    },
+    "done": true
+  },
+  "tropicalfish:spotty/lime/active": {
+    "criteria": {
+      "active": "2026-01-26 02:33:51 +0000"
+    },
+    "done": true
+  },
+  "tropicalfish:spotty/main": {
+    "criteria": {
+      "variant_light_blue_pink": "2026-01-26 02:34:06 +0000",
+      "variant_yellow_white": "2026-01-26 02:33:51 +0000"
+    },
+    "done": false
+  },
+  "tropicalfish:spotty/pink/pattern_light_blue": {
+    "criteria": {
+      "variant_light_blue": "2026-01-26 02:34:06 +0000"
+    },
+    "done": true
+  },
+  "tropicalfish:spotty/body_pink": {
+    "criteria": {
+      "variant_light_blue": "2026-01-26 02:34:06 +0000"
+    },
+    "done": false
+  },
+  "minecraft:story/shiny_gear": {
+    "criteria": {
+      "diamond_helmet": "2026-01-26 02:35:58 +0000"
+    },
+    "done": true
+  },
+  "tropicalfish:flopper/body_yellow": {
+    "criteria": {
+      "variant_yellow": "2026-01-26 02:43:28 +0000"
+    },
+    "done": false
+  },
+  "tropicalfish:flopper/yellow/pattern_yellow": {
+    "criteria": {
+      "variant_yellow": "2026-01-26 02:43:28 +0000"
+    },
+    "done": true
+  },
+  "tropicalfish:blockfish/white/active": {
+    "criteria": {
+      "active": "2026-01-26 02:43:30 +0000"
+    },
+    "done": true
+  },
+  "tropicalfish:blockfish/cyan/active": {
+    "criteria": {
+      "active": "2026-01-26 02:43:30 +0000"
+    },
+    "done": true
+  },
+  "tropicalfish:blockfish/gray/active": {
+    "criteria": {
+      "active": "2026-01-26 02:43:30 +0000"
+    },
+    "done": true
+  },
+  "tropicalfish:global_blockfish": {
+    "criteria": {
+      "variant_white_red": "2026-01-26 02:43:30 +0000"
+    },
+    "done": false
+  },
+  "tropicalfish:blockfish/magenta/active": {
+    "criteria": {
+      "active": "2026-01-26 02:43:30 +0000"
+    },
+    "done": true
+  },
+  "tropicalfish:blockfish/purple/active": {
+    "criteria": {
+      "active": "2026-01-26 02:43:30 +0000"
+    },
+    "done": true
+  },
+  "tropicalfish:blockfish/light_blue/active": {
+    "criteria": {
+      "active": "2026-01-26 02:43:30 +0000"
+    },
+    "done": true
+  },
+  "tropicalfish:blockfish/blue/active": {
+    "criteria": {
+      "active": "2026-01-26 02:43:30 +0000"
+    },
+    "done": true
+  },
+  "tropicalfish:blockfish/black/active": {
+    "criteria": {
+      "active": "2026-01-26 02:43:30 +0000"
+    },
+    "done": true
+  },
+  "tropicalfish:blockfish/red/pattern_white": {
+    "criteria": {
+      "variant_white": "2026-01-26 02:43:30 +0000"
+    },
+    "done": true
+  },
+  "tropicalfish:blockfish/pink/active": {
+    "criteria": {
+      "active": "2026-01-26 02:43:30 +0000"
+    },
+    "done": true
+  },
+  "tropicalfish:blockfish/orange/active": {
+    "criteria": {
+      "active": "2026-01-26 02:43:30 +0000"
+    },
+    "done": true
+  },
+  "tropicalfish:blockfish/main": {
+    "criteria": {
+      "variant_white_red": "2026-01-26 02:43:30 +0000"
+    },
+    "done": false
+  },
+  "tropicalfish:blockfish/lime/active": {
+    "criteria": {
+      "active": "2026-01-26 02:43:30 +0000"
+    },
+    "done": true
+  },
+  "tropicalfish:blockfish/yellow/active": {
+    "criteria": {
+      "active": "2026-01-26 02:43:30 +0000"
+    },
+    "done": true
+  },
+  "tropicalfish:blockfish/red/active": {
+    "criteria": {
+      "active": "2026-01-26 02:43:30 +0000"
+    },
+    "done": true
+  },
+  "tropicalfish:blockfish/brown/active": {
+    "criteria": {
+      "active": "2026-01-26 02:43:30 +0000"
+    },
+    "done": true
+  },
+  "tropicalfish:blockfish/body_red": {
+    "criteria": {
+      "variant_white": "2026-01-26 02:43:30 +0000"
+    },
+    "done": false
+  },
+  "tropicalfish:blockfish/green/active": {
+    "criteria": {
+      "active": "2026-01-26 02:43:30 +0000"
+    },
+    "done": true
+  },
+  "tropicalfish:blockfish/light_gray/active": {
+    "criteria": {
+      "active": "2026-01-26 02:43:30 +0000"
+    },
+    "done": true
+  },
+  "tropicalfish:clayfish/white/pattern_red": {
+    "criteria": {
+      "variant_red": "2026-01-26 02:43:52 +0000"
+    },
+    "done": true
+  },
+  "tropicalfish:clayfish/body_white": {
+    "criteria": {
+      "variant_red": "2026-01-26 02:43:52 +0000"
+    },
+    "done": false
+  },
+  "tropicalfish:snooper/light_gray/active": {
+    "criteria": {
+      "active": "2026-01-26 02:44:32 +0000"
+    },
+    "done": true
+  },
+  "tropicalfish:snooper/gray/active": {
+    "criteria": {
+      "active": "2026-01-26 02:44:32 +0000"
+    },
+    "done": true
+  },
+  "tropicalfish:snooper/lime/active": {
+    "criteria": {
+      "active": "2026-01-26 02:44:32 +0000"
+    },
+    "done": true
+  },
+  "tropicalfish:snooper/brown/active": {
+    "criteria": {
+      "active": "2026-01-26 02:44:32 +0000"
+    },
+    "done": true
+  },
+  "tropicalfish:snooper/gray/pattern_red": {
+    "criteria": {
+      "variant_red": "2026-01-26 02:44:32 +0000"
+    },
+    "done": true
+  },
+  "tropicalfish:snooper/pink/active": {
+    "criteria": {
+      "active": "2026-01-26 02:44:32 +0000"
+    },
+    "done": true
+  },
+  "tropicalfish:snooper/magenta/active": {
+    "criteria": {
+      "active": "2026-01-26 02:44:32 +0000"
+    },
+    "done": true
+  },
+  "tropicalfish:snooper/black/active": {
+    "criteria": {
+      "active": "2026-01-26 02:44:32 +0000"
+    },
+    "done": true
+  },
+  "tropicalfish:snooper/main": {
+    "criteria": {
+      "variant_red_gray": "2026-01-26 02:44:32 +0000"
+    },
+    "done": false
+  },
+  "tropicalfish:snooper/cyan/active": {
+    "criteria": {
+      "active": "2026-01-26 02:44:32 +0000"
+    },
+    "done": true
+  },
+  "tropicalfish:snooper/body_gray": {
+    "criteria": {
+      "variant_red": "2026-01-26 02:44:32 +0000"
+    },
+    "done": false
+  },
+  "tropicalfish:snooper/light_blue/active": {
+    "criteria": {
+      "active": "2026-01-26 02:44:32 +0000"
+    },
+    "done": true
+  },
+  "tropicalfish:snooper/yellow/active": {
+    "criteria": {
+      "active": "2026-01-26 02:44:32 +0000"
+    },
+    "done": true
+  },
+  "tropicalfish:snooper/blue/active": {
+    "criteria": {
+      "active": "2026-01-26 02:44:32 +0000"
+    },
+    "done": true
+  },
+  "tropicalfish:snooper/orange/active": {
+    "criteria": {
+      "active": "2026-01-26 02:44:32 +0000"
+    },
+    "done": true
+  },
+  "tropicalfish:snooper/purple/active": {
+    "criteria": {
+      "active": "2026-01-26 02:44:32 +0000"
+    },
+    "done": true
+  },
+  "tropicalfish:snooper/red/active": {
+    "criteria": {
+      "active": "2026-01-26 02:44:32 +0000"
+    },
+    "done": true
+  },
+  "tropicalfish:snooper/green/active": {
+    "criteria": {
+      "active": "2026-01-26 02:44:32 +0000"
+    },
+    "done": true
+  },
+  "tropicalfish:global_snooper": {
+    "criteria": {
+      "variant_red_gray": "2026-01-26 02:44:32 +0000"
+    },
+    "done": false
+  },
+  "tropicalfish:snooper/white/active": {
+    "criteria": {
+      "active": "2026-01-26 02:44:32 +0000"
+    },
+    "done": true
+  },
+  "minecraft:recipes/combat/wolf_armor": {
+    "criteria": {
+      "has_armadillo_scute": "2026-01-26 03:24:57 +0000"
+    },
+    "done": true
+  },
+  "minecraft:recipes/decorations/dye_pink_carpet": {
+    "criteria": {
+      "has_needed_dye": "2026-01-26 03:31:44 +0000"
+    },
+    "done": true
+  },
+  "minecraft:recipes/decorations/pink_stained_glass_pane_from_glass_pane": {
+    "criteria": {
+      "has_pink_dye": "2026-01-26 03:31:44 +0000"
+    },
+    "done": true
+  },
+  "minecraft:recipes/decorations/dye_pink_bed": {
+    "criteria": {
+      "has_needed_dye": "2026-01-26 03:31:44 +0000"
+    },
+    "done": true
+  },
+  "minecraft:recipes/decorations/pink_candle": {
+    "criteria": {
+      "has_pink_dye": "2026-01-26 03:31:44 +0000"
+    },
+    "done": true
+  },
+  "minecraft:recipes/misc/magenta_dye_from_purple_and_pink": {
+    "criteria": {
+      "has_pink_dye": "2026-01-26 03:31:44 +0000"
+    },
+    "done": true
+  },
+  "minecraft:recipes/misc/magenta_dye_from_blue_red_pink": {
+    "criteria": {
+      "has_pink_dye": "2026-01-26 03:31:44 +0000"
+    },
+    "done": true
+  },
+  "minecraft:recipes/tools/pink_bundle": {
+    "criteria": {
+      "has_pink_dye": "2026-01-26 03:31:44 +0000"
+    },
+    "done": true
+  },
+  "minecraft:recipes/combat/dye_pink_harness": {
+    "criteria": {
+      "has_needed_dye": "2026-01-26 03:31:44 +0000"
+    },
+    "done": true
+  },
+  "minecraft:recipes/building_blocks/dye_pink_wool": {
+    "criteria": {
+      "has_needed_dye": "2026-01-26 03:31:44 +0000"
+    },
+    "done": true
+  },
+  "minecraft:recipes/decorations/pink_bed": {
+    "criteria": {
+      "has_pink_wool": "2026-01-26 03:31:54 +0000"
+    },
+    "done": true
+  },
+  "minecraft:recipes/decorations/pink_banner": {
+    "criteria": {
+      "has_pink_wool": "2026-01-26 03:31:54 +0000"
+    },
+    "done": true
+  },
+  "minecraft:recipes/decorations/pink_carpet": {
+    "criteria": {
+      "has_pink_wool": "2026-01-26 03:31:54 +0000"
+    },
+    "done": true
+  },
+  "mini_blocks:recipes/birch_planks": {
+    "criteria": {
+      "has_item": "2026-01-26 03:32:54 +0000"
+    },
+    "done": true
+  },
+  "minecraft:recipes/redstone/birch_trapdoor": {
+    "criteria": {
+      "has_planks": "2026-01-26 03:32:54 +0000"
+    },
+    "done": true
+  },
+  "minecraft:recipes/redstone/birch_fence_gate": {
+    "criteria": {
+      "has_planks": "2026-01-26 03:32:54 +0000"
+    },
+    "done": true
+  },
+  "minecraft:recipes/redstone/birch_pressure_plate": {
+    "criteria": {
+      "has_planks": "2026-01-26 03:32:54 +0000"
+    },
+    "done": true
+  },
+  "minecraft:recipes/decorations/birch_fence": {
+    "criteria": {
+      "has_planks": "2026-01-26 03:32:54 +0000"
+    },
+    "done": true
+  },
+  "minecraft:recipes/redstone/birch_button": {
+    "criteria": {
+      "has_planks": "2026-01-26 03:32:54 +0000"
+    },
+    "done": true
+  },
+  "minecraft:recipes/decorations/birch_sign": {
+    "criteria": {
+      "has_planks": "2026-01-26 03:32:54 +0000"
+    },
+    "done": true
+  },
+  "minecraft:recipes/building_blocks/birch_stairs": {
+    "criteria": {
+      "has_planks": "2026-01-26 03:32:54 +0000"
+    },
+    "done": true
+  },
+  "minecraft:recipes/building_blocks/birch_slab": {
+    "criteria": {
+      "has_planks": "2026-01-26 03:32:54 +0000"
+    },
+    "done": true
+  },
+  "minecraft:recipes/redstone/birch_door": {
+    "criteria": {
+      "has_planks": "2026-01-26 03:32:54 +0000"
+    },
+    "done": true
+  },
+  "minecraft:recipes/food/cake": {
+    "criteria": {
+      "has_egg": "2026-01-26 04:21:55 +0000"
+    },
+    "done": true
+  },
+  "minecraft:recipes/transportation/hopper_minecart": {
+    "criteria": {
+      "has_minecart": "2026-01-26 04:22:14 +0000"
+    },
+    "done": true
+  },
+  "minecraft:recipes/transportation/tnt_minecart": {
+    "criteria": {
+      "has_minecart": "2026-01-26 04:22:14 +0000"
+    },
+    "done": true
+  },
+  "minecraft:recipes/transportation/furnace_minecart": {
+    "criteria": {
+      "has_minecart": "2026-01-26 04:22:14 +0000"
+    },
+    "done": true
+  },
+  "minecraft:recipes/transportation/chest_minecart": {
+    "criteria": {
+      "has_minecart": "2026-01-26 04:22:14 +0000"
+    },
+    "done": true
+  },
+  "minecraft:recipes/transportation/rail": {
+    "criteria": {
+      "has_minecart": "2026-01-26 04:22:14 +0000"
+    },
+    "done": true
+  },
+  "minecraft:story/deflect_arrow": {
+    "criteria": {
+      "deflected_projectile": "2026-01-26 04:40:46 +0000"
+    },
+    "done": true
+  },
+  "minecraft:recipes/misc/copper_nugget_from_blasting": {
+    "criteria": {
+      "has_copper_boots": "2026-01-26 04:43:09 +0000"
+    },
+    "done": true
+  },
+  "minecraft:recipes/misc/copper_nugget_from_smelting": {
+    "criteria": {
+      "has_copper_boots": "2026-01-26 04:43:09 +0000"
+    },
+    "done": true
+  },
+  "minecraft:recipes/misc/blue_dye_from_cornflower": {
+    "criteria": {
+      "has_cornflower": "2026-01-26 04:59:46 +0000"
+    },
+    "done": true
+  },
+  "minecraft:recipes/food/suspicious_stew_from_cornflower": {
+    "criteria": {
+      "has_cornflower": "2026-01-26 04:59:46 +0000"
+    },
+    "done": true
+  },
+  "minecraft:recipes/decorations/diorite_wall_from_diorite_stonecutting": {
+    "criteria": {
+      "has_diorite": "2026-01-26 05:02:35 +0000"
+    },
+    "done": true
+  },
+  "minecraft:recipes/building_blocks/andesite": {
+    "criteria": {
+      "has_stone": "2026-01-26 05:02:35 +0000"
+    },
+    "done": true
+  },
+  "minecraft:recipes/building_blocks/polished_diorite_slab_from_diorite_stonecutting": {
+    "criteria": {
+      "has_diorite": "2026-01-26 05:02:35 +0000"
+    },
+    "done": true
+  },
+  "mini_blocks:recipes/diorite": {
+    "criteria": {
+      "has_item": "2026-01-26 05:02:35 +0000"
+    },
+    "done": true
+  },
+  "minecraft:recipes/building_blocks/diorite_stairs_from_diorite_stonecutting": {
+    "criteria": {
+      "has_diorite": "2026-01-26 05:02:35 +0000"
+    },
+    "done": true
+  },
+  "minecraft:recipes/building_blocks/polished_diorite_stairs_from_diorite_stonecutting": {
+    "criteria": {
+      "has_diorite": "2026-01-26 05:02:35 +0000"
+    },
+    "done": true
+  },
+  "minecraft:recipes/building_blocks/diorite_slab_from_diorite_stonecutting": {
+    "criteria": {
+      "has_diorite": "2026-01-26 05:02:35 +0000"
+    },
+    "done": true
+  },
+  "minecraft:recipes/building_blocks/diorite_stairs": {
+    "criteria": {
+      "has_diorite": "2026-01-26 05:02:35 +0000"
+    },
+    "done": true
+  },
+  "minecraft:recipes/building_blocks/polished_diorite_from_diorite_stonecutting": {
+    "criteria": {
+      "has_diorite": "2026-01-26 05:02:35 +0000"
+    },
+    "done": true
+  },
+  "minecraft:recipes/building_blocks/polished_diorite": {
+    "criteria": {
+      "has_diorite": "2026-01-26 05:02:35 +0000"
+    },
+    "done": true
+  },
+  "minecraft:recipes/building_blocks/diorite_slab": {
+    "criteria": {
+      "has_diorite": "2026-01-26 05:02:35 +0000"
+    },
+    "done": true
+  },
+  "minecraft:recipes/decorations/diorite_wall": {
+    "criteria": {
+      "has_diorite": "2026-01-26 05:02:35 +0000"
+    },
+    "done": true
+  },
+  "minecraft:recipes/building_blocks/andesite_stairs": {
+    "criteria": {
+      "has_andesite": "2026-01-26 05:04:00 +0000"
+    },
+    "done": true
+  },
+  "minecraft:recipes/building_blocks/andesite_stairs_from_andesite_stonecutting": {
+    "criteria": {
+      "has_andesite": "2026-01-26 05:04:00 +0000"
+    },
+    "done": true
+  },
+  "minecraft:recipes/building_blocks/andesite_slab": {
+    "criteria": {
+      "has_andesite": "2026-01-26 05:04:00 +0000"
+    },
+    "done": true
+  },
+  "minecraft:recipes/decorations/andesite_wall": {
+    "criteria": {
+      "has_andesite": "2026-01-26 05:04:00 +0000"
+    },
+    "done": true
+  },
+  "mini_blocks:recipes/andesite": {
+    "criteria": {
+      "has_item": "2026-01-26 05:04:00 +0000"
+    },
+    "done": true
+  },
+  "minecraft:recipes/building_blocks/andesite_slab_from_andesite_stonecutting": {
+    "criteria": {
+      "has_andesite": "2026-01-26 05:04:00 +0000"
+    },
+    "done": true
+  },
+  "minecraft:recipes/building_blocks/polished_andesite": {
+    "criteria": {
+      "has_andesite": "2026-01-26 05:04:00 +0000"
+    },
+    "done": true
+  },
+  "minecraft:recipes/building_blocks/polished_andesite_stairs_from_andesite_stonecutting": {
+    "criteria": {
+      "has_andesite": "2026-01-26 05:04:00 +0000"
+    },
+    "done": true
+  },
+  "minecraft:recipes/building_blocks/polished_andesite_from_andesite_stonecutting": {
+    "criteria": {
+      "has_andesite": "2026-01-26 05:04:00 +0000"
+    },
+    "done": true
+  },
+  "minecraft:recipes/building_blocks/polished_andesite_slab_from_andesite_stonecutting": {
+    "criteria": {
+      "has_andesite": "2026-01-26 05:04:00 +0000"
+    },
+    "done": true
+  },
+  "minecraft:recipes/decorations/andesite_wall_from_andesite_stonecutting": {
+    "criteria": {
+      "has_andesite": "2026-01-26 05:04:00 +0000"
+    },
+    "done": true
+  },
+  "minecraft:recipes/building_blocks/dripstone_block": {
+    "criteria": {
+      "has_pointed_dripstone": "2026-01-26 05:28:18 +0000"
+    },
+    "done": true
+  },
+  "minecraft:recipes/redstone/dispenser": {
+    "criteria": {
+      "has_bow": "2026-01-26 05:33:04 +0000"
+    },
+    "done": true
+  },
+  "minecraft:adventure/avoid_vibration": {
+    "criteria": {
+      "avoid_vibration": "2026-01-26 05:36:14 +0000"
+    },
+    "done": true
+  },
+  "minecraft:recipes/misc/yellow_dye_from_wildflowers": {
+    "criteria": {
+      "has_wildflowers": "2026-01-26 05:40:29 +0000"
+    },
+    "done": true
+  },
+  "minecraft:recipes/building_blocks/waxed_copper_lantern_from_honeycomb": {
+    "criteria": {
+      "has_copper_lantern": "2026-01-26 05:54:04 +0000"
+    },
+    "done": true
+  },
+  "minecraft:recipes/misc/gold_nugget_from_smelting": {
+    "criteria": {
+      "has_golden_helmet": "2026-01-26 06:02:44 +0000"
+    },
+    "done": true
+  },
+  "minecraft:recipes/misc/gold_nugget_from_blasting": {
+    "criteria": {
+      "has_golden_helmet": "2026-01-26 06:02:44 +0000"
+    },
+    "done": true
+  },
+  "tropicalfish:dasher/cyan/pattern_pink": {
+    "criteria": {
+      "variant_pink": "2026-02-28 04:22:06 +0000"
+    },
+    "done": true
+  },
+  "minecraft:recipes/decorations/scaffolding": {
+    "criteria": {
+      "has_bamboo": "2026-02-28 04:26:36 +0000"
+    },
+    "done": true
+  },
+  "minecraft:recipes/building_blocks/bamboo_block": {
+    "criteria": {
+      "has_bamboo": "2026-02-28 04:26:36 +0000"
+    },
+    "done": true
+  },
+  "minecraft:recipes/misc/stick_from_bamboo_item": {
+    "criteria": {
+      "has_bamboo": "2026-02-28 04:26:36 +0000"
+    },
+    "done": true
+  },
+  "mini_blocks:recipes/sandstone": {
+    "criteria": {
+      "has_item": "2026-02-28 04:55:13 +0000"
+    },
+    "done": true
+  },
+  "minecraft:recipes/building_blocks/cut_sandstone_from_sandstone_stonecutting": {
+    "criteria": {
+      "has_sandstone": "2026-02-28 04:55:13 +0000"
+    },
+    "done": true
+  },
+  "minecraft:recipes/building_blocks/sandstone_slab": {
+    "criteria": {
+      "has_sandstone": "2026-02-28 04:55:13 +0000"
+    },
+    "done": true
+  },
+  "minecraft:recipes/decorations/sandstone_wall": {
+    "criteria": {
+      "has_sandstone": "2026-02-28 04:55:13 +0000"
+    },
+    "done": true
+  },
+  "minecraft:recipes/decorations/sandstone_wall_from_sandstone_stonecutting": {
+    "criteria": {
+      "has_sandstone": "2026-02-28 04:55:13 +0000"
+    },
+    "done": true
+  },
+  "minecraft:recipes/building_blocks/smooth_sandstone": {
+    "criteria": {
+      "has_sandstone": "2026-02-28 04:55:13 +0000"
+    },
+    "done": true
+  },
+  "minecraft:recipes/building_blocks/cut_sandstone_slab_from_sandstone_stonecutting": {
+    "criteria": {
+      "has_sandstone": "2026-02-28 04:55:13 +0000"
+    },
+    "done": true
+  },
+  "minecraft:recipes/building_blocks/sandstone_slab_from_sandstone_stonecutting": {
+    "criteria": {
+      "has_sandstone": "2026-02-28 04:55:13 +0000"
+    },
+    "done": true
+  },
+  "minecraft:recipes/building_blocks/cut_sandstone": {
+    "criteria": {
+      "has_sandstone": "2026-02-28 04:55:13 +0000"
+    },
+    "done": true
+  },
+  "minecraft:recipes/building_blocks/sandstone_stairs_from_sandstone_stonecutting": {
+    "criteria": {
+      "has_sandstone": "2026-02-28 04:55:13 +0000"
+    },
+    "done": true
+  },
+  "minecraft:recipes/building_blocks/sandstone_stairs": {
+    "criteria": {
+      "has_sandstone": "2026-02-28 04:55:13 +0000"
+    },
+    "done": true
+  },
+  "minecraft:recipes/building_blocks/chiseled_sandstone_from_sandstone_stonecutting": {
+    "criteria": {
+      "has_sandstone": "2026-02-28 04:55:13 +0000"
+    },
+    "done": true
+  },
+  "minecraft:recipes/building_blocks/tuff_brick_slab": {
+    "criteria": {
+      "has_tuff_bricks": "2026-02-28 05:20:08 +0000"
+    },
+    "done": true
+  },
+  "minecraft:adventure/minecraft_trials_edition": {
+    "criteria": {
+      "minecraft_trials_edition": "2026-02-28 05:20:08 +0000"
+    },
+    "done": true
+  },
+  "mini_blocks:recipes/tuff_bricks": {
+    "criteria": {
+      "has_item": "2026-02-28 05:20:08 +0000"
+    },
+    "done": true
+  },
+  "minecraft:recipes/building_blocks/tuff_brick_stairs_from_tuff_bricks_stonecutting": {
+    "criteria": {
+      "has_tuff_bricks": "2026-02-28 05:20:08 +0000"
+    },
+    "done": true
+  },
+  "minecraft:recipes/decorations/tuff_brick_wall_from_tuff_bricks_stonecutting": {
+    "criteria": {
+      "has_tuff_bricks": "2026-02-28 05:20:08 +0000"
+    },
+    "done": true
+  },
+  "minecraft:recipes/building_blocks/tuff_brick_slab_from_tuff_bricks_stonecutting": {
+    "criteria": {
+      "has_tuff_bricks": "2026-02-28 05:20:08 +0000"
+    },
+    "done": true
+  },
+  "minecraft:recipes/decorations/tuff_brick_wall": {
+    "criteria": {
+      "has_tuff_bricks": "2026-02-28 05:20:08 +0000"
+    },
+    "done": true
+  },
+  "minecraft:recipes/building_blocks/tuff_brick_stairs": {
+    "criteria": {
+      "has_tuff_bricks": "2026-02-28 05:20:08 +0000"
+    },
+    "done": true
+  },
+  "minecraft:recipes/building_blocks/chiseled_tuff_bricks_from_tuff_bricks_stonecutting": {
+    "criteria": {
+      "has_tuff_bricks": "2026-02-28 05:20:08 +0000"
+    },
+    "done": true
+  },
+  "minecraft:recipes/building_blocks/polished_tuff_slab_from_polished_tuff_stonecutting": {
+    "criteria": {
+      "has_polished_tuff": "2026-02-28 05:20:31 +0000"
+    },
+    "done": true
+  },
+  "minecraft:recipes/building_blocks/tuff_brick_slab_from_polished_tuff_stonecutting": {
+    "criteria": {
+      "has_polished_tuff": "2026-02-28 05:20:31 +0000"
+    },
+    "done": true
+  },
+  "minecraft:recipes/building_blocks/polished_tuff_stairs": {
+    "criteria": {
+      "has_polished_tuff": "2026-02-28 05:20:31 +0000"
+    },
+    "done": true
+  },
+  "minecraft:recipes/building_blocks/tuff_brick_stairs_from_polished_tuff_stonecutting": {
+    "criteria": {
+      "has_polished_tuff": "2026-02-28 05:20:31 +0000"
+    },
+    "done": true
+  },
+  "minecraft:recipes/decorations/tuff_brick_wall_from_polished_tuff_stonecutting": {
+    "criteria": {
+      "has_polished_tuff": "2026-02-28 05:20:31 +0000"
+    },
+    "done": true
+  },
+  "minecraft:recipes/building_blocks/polished_tuff_slab": {
+    "criteria": {
+      "has_polished_tuff": "2026-02-28 05:20:31 +0000"
+    },
+    "done": true
+  },
+  "minecraft:recipes/building_blocks/chiseled_tuff_bricks_from_polished_tuff_stonecutting": {
+    "criteria": {
+      "has_polished_tuff": "2026-02-28 05:20:31 +0000"
+    },
+    "done": true
+  },
+  "minecraft:recipes/decorations/polished_tuff_wall_from_polished_tuff_stonecutting": {
+    "criteria": {
+      "has_polished_tuff": "2026-02-28 05:20:31 +0000"
+    },
+    "done": true
+  },
+  "minecraft:recipes/decorations/polished_tuff_wall": {
+    "criteria": {
+      "has_polished_tuff": "2026-02-28 05:20:31 +0000"
+    },
+    "done": true
+  },
+  "minecraft:recipes/building_blocks/tuff_bricks": {
+    "criteria": {
+      "has_polished_tuff": "2026-02-28 05:20:31 +0000"
+    },
+    "done": true
+  },
+  "mini_blocks:recipes/polished_tuff": {
+    "criteria": {
+      "has_item": "2026-02-28 05:20:31 +0000"
+    },
+    "done": true
+  },
+  "minecraft:recipes/building_blocks/polished_tuff_stairs_from_polished_tuff_stonecutting": {
+    "criteria": {
+      "has_polished_tuff": "2026-02-28 05:20:31 +0000"
+    },
+    "done": true
+  },
+  "minecraft:recipes/building_blocks/tuff_bricks_from_polished_tuff_stonecutting": {
+    "criteria": {
+      "has_polished_tuff": "2026-02-28 05:20:31 +0000"
+    },
+    "done": true
+  },
+  "minecraft:recipes/misc/wind_charge": {
+    "criteria": {
+      "has_breeze_rod": "2026-02-28 05:25:40 +0000"
+    },
+    "done": true
+  },
+  "minecraft:recipes/combat/mace": {
+    "criteria": {
+      "has_breeze_rod": "2026-02-28 05:25:40 +0000"
+    },
+    "done": true
+  },
+  "minecraft:adventure/lighten_up": {
+    "criteria": {
+      "lighten_up": "2026-02-28 05:26:49 +0000"
+    },
+    "done": true
+  },
+  "minecraft:husbandry/wax_off": {
+    "criteria": {
+      "wax_off": "2026-02-28 05:26:49 +0000"
+    },
+    "done": true
+  },
+  "minecraft:recipes/decorations/snow": {
+    "criteria": {
+      "has_snowball": "2026-02-28 05:27:58 +0000"
+    },
+    "done": true
+  },
+  "minecraft:recipes/building_blocks/snow_block": {
+    "criteria": {
+      "has_snowball": "2026-02-28 05:27:58 +0000"
+    },
+    "done": true
+  },
+  "minecraft:recipes/building_blocks/waxed_cut_copper_stairs_from_waxed_copper_block_stonecutting": {
+    "criteria": {
+      "has_waxed_copper_block": "2026-02-28 05:29:05 +0000"
+    },
+    "done": true
+  },
+  "minecraft:recipes/building_blocks/waxed_chiseled_copper_from_waxed_copper_block_stonecutting": {
+    "criteria": {
+      "has_waxed_copper_block": "2026-02-28 05:29:05 +0000"
+    },
+    "done": true
+  },
+  "minecraft:recipes/building_blocks/waxed_copper_grate_from_waxed_copper_block_stonecutting": {
+    "criteria": {
+      "has_waxed_copper_block": "2026-02-28 05:29:05 +0000"
+    },
+    "done": true
+  },
+  "minecraft:recipes/building_blocks/waxed_cut_copper": {
+    "criteria": {
+      "has_waxed_copper_block": "2026-02-28 05:29:05 +0000"
+    },
+    "done": true
+  },
+  "minecraft:recipes/building_blocks/waxed_cut_copper_from_waxed_copper_block_stonecutting": {
+    "criteria": {
+      "has_waxed_copper_block": "2026-02-28 05:29:05 +0000"
+    },
+    "done": true
+  },
+  "minecraft:recipes/building_blocks/waxed_cut_copper_slab_from_waxed_copper_block_stonecutting": {
+    "criteria": {
+      "has_waxed_copper_block": "2026-02-28 05:29:05 +0000"
+    },
+    "done": true
+  },
+  "minecraft:recipes/building_blocks/waxed_copper_grate": {
+    "criteria": {
+      "has_waxed_copper_block": "2026-02-28 05:29:05 +0000"
+    },
+    "done": true
+  },
+  "minecraft:recipes/misc/copper_ingot_from_waxed_copper_block": {
+    "criteria": {
+      "has_waxed_copper_block": "2026-02-28 05:29:05 +0000"
+    },
+    "done": true
+  },
+  "minecraft:recipes/redstone/waxed_copper_bulb": {
+    "criteria": {
+      "has_waxed_copper_block": "2026-02-28 05:29:05 +0000"
+    },
+    "done": true
+  },
+  "minecraft:recipes/building_blocks/waxed_oxidized_cut_copper_stairs_from_waxed_oxidized_copper_stonecutting": {
+    "criteria": {
+      "has_waxed_oxidized_copper": "2026-02-28 05:29:07 +0000"
+    },
+    "done": true
+  },
+  "minecraft:recipes/building_blocks/waxed_oxidized_chiseled_copper_from_waxed_oxidized_copper_stonecutting": {
+    "criteria": {
+      "has_waxed_oxidized_copper": "2026-02-28 05:29:07 +0000"
+    },
+    "done": true
+  },
+  "minecraft:recipes/building_blocks/waxed_oxidized_cut_copper": {
+    "criteria": {
+      "has_waxed_oxidized_copper": "2026-02-28 05:29:07 +0000"
+    },
+    "done": true
+  },
+  "minecraft:recipes/building_blocks/waxed_oxidized_cut_copper_slab_from_waxed_oxidized_copper_stonecutting": {
+    "criteria": {
+      "has_waxed_oxidized_copper": "2026-02-28 05:29:07 +0000"
+    },
+    "done": true
+  },
+  "minecraft:recipes/redstone/waxed_oxidized_copper_bulb": {
+    "criteria": {
+      "has_waxed_oxidized_copper": "2026-02-28 05:29:07 +0000"
+    },
+    "done": true
+  },
+  "minecraft:recipes/building_blocks/waxed_oxidized_cut_copper_from_waxed_oxidized_copper_stonecutting": {
+    "criteria": {
+      "has_waxed_oxidized_copper": "2026-02-28 05:29:07 +0000"
+    },
+    "done": true
+  },
+  "minecraft:recipes/building_blocks/waxed_oxidized_copper_grate_from_waxed_oxidized_copper_stonecutting": {
+    "criteria": {
+      "has_waxed_oxidized_copper": "2026-02-28 05:29:07 +0000"
+    },
+    "done": true
+  },
+  "minecraft:recipes/building_blocks/waxed_oxidized_copper_grate": {
+    "criteria": {
+      "has_waxed_oxidized_copper": "2026-02-28 05:29:07 +0000"
+    },
+    "done": true
+  },
+  "minecraft:adventure/under_lock_and_key": {
+    "criteria": {
+      "under_lock_and_key": "2026-02-28 05:29:38 +0000"
+    },
+    "done": true
+  },
+  "minecraft:recipes/decorations/flower_pot": {
+    "criteria": {
+      "has_brick": "2026-02-28 05:42:29 +0000"
+    },
+    "done": true
+  },
+  "minecraft:recipes/building_blocks/bricks": {
+    "criteria": {
+      "has_brick": "2026-02-28 05:42:29 +0000"
+    },
+    "done": true
+  },
+  "minecraft:recipes/decorations/decorated_pot_simple": {
+    "criteria": {
+      "has_brick": "2026-02-28 05:42:29 +0000"
+    },
+    "done": true
+  },
+  "minecraft:adventure/salvage_sherd": {
+    "criteria": {
+      "has_sherd": "2026-02-28 05:42:39 +0000"
+    },
+    "done": false
+  },
+  "minecraft:recipes/building_blocks/emerald_block": {
+    "criteria": {
+      "has_emerald": "2026-02-28 05:42:39 +0000"
+    },
+    "done": true
+  },
+  "minecraft:recipes/misc/diamond": {
+    "criteria": {
+      "has_diamond_block": "2026-02-28 05:42:47 +0000"
+    },
+    "done": true
+  },
+  "mini_blocks:recipes/diamond_block": {
+    "criteria": {
+      "has_item": "2026-02-28 05:42:47 +0000"
+    },
+    "done": true
+  },
+  "minecraft:recipes/redstone/sticky_piston": {
+    "criteria": {
+      "has_slime_ball": "2026-02-28 06:08:36 +0000"
+    },
+    "done": true
+  },
+  "minecraft:recipes/redstone/slime_block": {
+    "criteria": {
+      "has_slime_ball": "2026-02-28 06:08:36 +0000"
+    },
+    "done": true
+  },
+  "minecraft:adventure/revaulting": {
+    "criteria": {
+      "revaulting": "2026-02-28 06:10:46 +0000"
+    },
+    "done": true
+  },
+  "minecraft:recipes/misc/mojang_banner_pattern": {
+    "criteria": {
+      "has_enchanted_golden_apple": "2026-02-28 06:10:48 +0000"
+    },
+    "done": true
+  },
+  "mini_blocks:recipes/emerald_block": {
+    "criteria": {
+      "has_item": "2026-02-28 06:10:50 +0000"
+    },
+    "done": true
+  },
+  "minecraft:recipes/misc/emerald": {
+    "criteria": {
+      "has_emerald_block": "2026-02-28 06:10:50 +0000"
+    },
+    "done": true
+  },
+  "minecraft:recipes/building_blocks/white_wool_from_string": {
+    "criteria": {
+      "has_string": "2026-02-28 06:12:46 +0000"
+    },
+    "done": true
+  },
+  "minecraft:recipes/tools/lead": {
+    "criteria": {
+      "has_string": "2026-02-28 06:12:46 +0000"
+    },
+    "done": true
+  },
+  "minecraft:recipes/combat/bow": {
+    "criteria": {
+      "has_string": "2026-02-28 06:12:46 +0000"
+    },
+    "done": true
+  },
+  "minecraft:recipes/decorations/candle": {
+    "criteria": {
+      "has_string": "2026-02-28 06:12:46 +0000"
+    },
+    "done": true
+  },
+  "minecraft:recipes/tools/fishing_rod": {
+    "criteria": {
+      "has_string": "2026-02-28 06:12:46 +0000"
+    },
+    "done": true
+  },
+  "minecraft:recipes/redstone/tripwire_hook": {
+    "criteria": {
+      "has_string": "2026-02-28 06:12:46 +0000"
+    },
+    "done": true
+  },
+  "minecraft:recipes/decorations/loom": {
+    "criteria": {
+      "has_string": "2026-02-28 06:12:46 +0000"
+    },
+    "done": true
+  },
+  "minecraft:recipes/tools/bundle": {
+    "criteria": {
+      "has_string": "2026-02-28 06:12:46 +0000"
+    },
+    "done": true
+  },
+  "minecraft:adventure/shoot_arrow": {
+    "criteria": {
+      "shot_arrow": "2026-02-28 06:16:44 +0000"
+    },
+    "done": true
+  },
+  "minecraft:recipes/decorations/honeycomb_block": {
+    "criteria": {
+      "has_honeycomb": "2026-02-28 06:17:46 +0000"
+    },
+    "done": true
+  },
+  "minecraft:recipes/decorations/beehive": {
+    "criteria": {
+      "has_honeycomb": "2026-02-28 06:17:46 +0000"
+    },
+    "done": true
+  },
+  "minecraft:recipes/misc/flow_armor_trim_smithing_template": {
+    "criteria": {
+      "has_flow_armor_trim_smithing_template": "2026-02-28 06:21:05 +0000"
+    },
+    "done": true
+  },
+  "minecraft:recipes/misc/flow_armor_trim_smithing_template_smithing_trim": {
+    "criteria": {
+      "has_smithing_trim_template": "2026-02-28 06:21:05 +0000"
+    },
+    "done": true
+  },
+  "mini_blocks:recipes/bricks": {
+    "criteria": {
+      "has_item": "2026-02-28 06:22:51 +0000"
+    },
+    "done": true
+  },
+  "minecraft:recipes/building_blocks/brick_slab_from_bricks_stonecutting": {
+    "criteria": {
+      "has_bricks": "2026-02-28 06:22:51 +0000"
+    },
+    "done": true
+  },
+  "minecraft:recipes/decorations/brick_wall_from_bricks_stonecutting": {
+    "criteria": {
+      "has_bricks": "2026-02-28 06:22:51 +0000"
+    },
+    "done": true
+  },
+  "minecraft:recipes/building_blocks/brick_stairs_from_bricks_stonecutting": {
+    "criteria": {
+      "has_bricks": "2026-02-28 06:22:51 +0000"
+    },
+    "done": true
+  },
+  "minecraft:recipes/decorations/brick_wall": {
+    "criteria": {
+      "has_bricks": "2026-02-28 06:22:51 +0000"
+    },
+    "done": true
+  },
+  "minecraft:recipes/building_blocks/brick_stairs": {
+    "criteria": {
+      "has_bricks": "2026-02-28 06:22:51 +0000"
+    },
+    "done": true
+  },
+  "minecraft:recipes/misc/field_masoned_banner_pattern": {
+    "criteria": {
+      "has_bricks": "2026-02-28 06:22:51 +0000"
+    },
+    "done": true
+  },
+  "minecraft:recipes/building_blocks/brick_slab": {
+    "criteria": {
+      "has_bricks": "2026-02-28 06:22:51 +0000"
+    },
+    "done": true
+  },
+  "minecraft:recipes/misc/coal": {
+    "criteria": {
+      "has_coal_block": "2026-02-28 07:24:35 +0000"
+    },
+    "done": true
+  },
+  "mini_blocks:recipes/coal_block": {
+    "criteria": {
+      "has_item": "2026-02-28 07:24:35 +0000"
+    },
+    "done": true
+  },
+  "minecraft:recipes/misc/pink_dye_from_cactus_flower": {
+    "criteria": {
+      "has_cactus_flower": "2026-02-28 07:38:09 +0000"
+    },
+    "done": true
+  },
+  "minecraft:recipes/redstone/crafter": {
+    "criteria": {
+      "has_dropper": "2026-05-22 00:37:05 +0000"
+    },
+    "done": true
+  },
+  "minecraft:recipes/decorations/purple_bed": {
+    "criteria": {
+      "has_purple_wool": "2026-05-22 00:21:12 +0000"
+    },
+    "done": true
+  },
+  "minecraft:recipes/decorations/purple_carpet": {
+    "criteria": {
+      "has_purple_wool": "2026-05-22 00:21:12 +0000"
+    },
+    "done": true
+  },
+  "mini_blocks:recipes/dropper": {
+    "criteria": {
+      "has_item": "2026-05-22 00:37:05 +0000"
+    },
+    "done": true
+  },
+  "minecraft:recipes/combat/stone_spear": {
+    "criteria": {
+      "has_cobblestone": "2026-05-22 00:16:19 +0000"
+    },
+    "done": true
+  },
+  "minecraft:recipes/combat/diamond_spear": {
+    "criteria": {
+      "has_diamond": "2026-05-22 00:16:19 +0000"
+    },
+    "done": true
+  },
+  "vanillatweaks:painting_picker": {
+    "criteria": {
+      "tick": "2026-05-22 00:16:19 +0000"
+    },
+    "done": true
+  },
+  "minecraft:recipes/decorations/purple_banner": {
+    "criteria": {
+      "has_purple_wool": "2026-05-22 00:21:12 +0000"
+    },
+    "done": true
+  },
+  "DataVersion": 4790
+}

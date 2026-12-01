@@ -1,0 +1,12 @@
+{
+    "asset_id": "gc:thumbsup",
+    "author": {
+        "translate": "painting.gc.thumbsup.author"
+    },
+    "title": {
+        "color": "green",
+        "translate": "painting.gc.thumbsup.title"
+    },
+    "height": 4,
+    "width": 4
+}

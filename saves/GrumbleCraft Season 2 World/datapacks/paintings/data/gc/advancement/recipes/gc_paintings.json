@@ -1,0 +1,32 @@
+{
+  "criteria": {
+    "has_painting": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": "minecraft:painting"
+          }
+        ]
+      }
+    }
+  },
+  "rewards": {
+    "recipes": [
+      "gc:painting_variant/dragon",
+      "gc:painting_variant/founders",
+      "gc:painting_variant/magoose_on_horse",
+      "gc:painting_variant/new_zealand_poster",
+      "gc:painting_variant/pigscene_robot",
+      "gc:painting_variant/s1_map",
+      "gc:painting_variant/thumbsup",
+      "gc:painting_variant/umurica",
+      "gc:painting_variant/sardines",
+      "gc:painting_variant/verdant",
+      "gc:painting_variant/virtue",
+      "gc:painting_variant/monalisa",
+      "gc:painting_variant/monarobo",
+      "gc:painting_variant/hacienda"
+    ]
+  }
+}

@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:smithing_transform",
+  "template": "minecraft:shears",
+  "base": "minecraft:iron_leggings",
+  "addition": "minecraft:brown_wool",
+  "result": {
+    "id": "minecraft:iron_leggings",
+    "components": {
+      "minecraft:custom_data": {
+        "armor_model_api": {
+          "model": "gc:geo/royal_tail.geo.json",
+          "texture": "gc:textures/armor/royal_tail.png"
+        }
+      }
+    }
+  }
+}

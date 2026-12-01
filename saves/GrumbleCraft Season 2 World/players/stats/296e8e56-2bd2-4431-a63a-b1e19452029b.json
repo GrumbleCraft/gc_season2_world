@@ -1,0 +1,35 @@
+{
+  "stats": {
+    "minecraft:custom": {
+      "minecraft:trigger_trapped_chest": 1,
+      "minecraft:time_since_rest": 2187252,
+      "minecraft:inspect_dropper": 9,
+      "minecraft:walk_one_cm": 30747,
+      "minecraft:leave_game": 31,
+      "minecraft:damage_taken": 15,
+      "minecraft:play_time": 2187252,
+      "minecraft:open_shulker_box": 18,
+      "minecraft:jump": 70,
+      "minecraft:time_since_death": 2187205,
+      "minecraft:drop": 3,
+      "minecraft:open_enderchest": 3,
+      "minecraft:sprint_one_cm": 80767,
+      "minecraft:open_chest": 54,
+      "minecraft:fall_one_cm": 225,
+      "minecraft:total_world_time": 2187252,
+      "minecraft:fly_one_cm": 766664,
+      "minecraft:walk_on_water_one_cm": 92,
+      "minecraft:crouch_one_cm": 1564,
+      "minecraft:sneak_time": 3245
+    },
+    "minecraft:picked_up": {
+      "minecraft:glass": 1
+    },
+    "minecraft:dropped": {
+      "minecraft:iron_nugget": 1,
+      "minecraft:elytra": 1,
+      "minecraft:glass": 1
+    }
+  },
+  "DataVersion": 4790
+}

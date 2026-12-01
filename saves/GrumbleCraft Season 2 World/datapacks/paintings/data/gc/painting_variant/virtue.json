@@ -1,0 +1,13 @@
+{
+  "asset_id": "gc:virtue",
+  "title": {
+    "color": "yellow",
+    "translate": "painting.gc.virtue.title"
+  },
+  "author": {
+    "color": "gray",
+    "translate": "painting.gc.virtue.author"
+  },
+  "width": 3,
+  "height": 4
+}
