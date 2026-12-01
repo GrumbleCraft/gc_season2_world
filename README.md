@@ -6,7 +6,7 @@
 3. Move contents of "gc_season2_world-main" into your new instance's .minecraft folder.
 
 ### Or
-Download the world: https://drive.google.com/file/d/1m8gv-HQTWcYfoT-g_BBflSXK_uUNtu2T/view?usp=sharing
+[Download the world](https://drive.usercontent.google.com/download?id=1m8gv-HQTWcYfoT-g_BBflSXK_uUNtu2T&export=download&authuser=0&confirm=t&uuid=4fc12b14-6d5c-4783-a323-c264e5e48dc3&at=AMrWOn0PIz7IfP2m04zdnI1bpbSC%3A1796167689472)
 
 #### Required mods (mods go in your .minecraft/mods folder):
 - [fabric-api-0.155.3+26.1.2.jar](https://raw.githubusercontent.com/GrumbleCraft/gc_season2_world/refs/heads/main/mods/fabric-api-0.155.3+26.1.2.jar)
