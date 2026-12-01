@@ -4,7 +4,7 @@
 Download and unzip the Minecraft instance (world, mods, resourcepack included)
 
 ### Or
-Download the world:
+Download the world: https://drive.google.com/file/d/1m8gv-HQTWcYfoT-g_BBflSXK_uUNtu2T/view?usp=sharing
 
 Required mods (mods go in your .minecraft/mods folder):
 - [fabric-api-0.155.3+26.1.2.jar](https://raw.githubusercontent.com/GrumbleCraft/gc_season2_world/refs/heads/main/mods/fabric-api-0.155.3+26.1.2.jar)
@@ -24,7 +24,5 @@ Make sure to install the resource pack, which is bundled in this world download.
 
 
 Loading the game:
-Experimental Settings: Click "I know what I'm doing" - this is only because we have a custom datapack for paintings. 
-
-
-
+1. Experimental Settings Warning : Click "I know what I'm doing!" - this is only because we have a custom data pack for paintings. 
+2. Setup Simple Voice Chat (hit "V" in game) to enable the custom audio
