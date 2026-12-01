@@ -5,3 +5,4 @@ usercache.json
 realms_persistence.json
 .fabric
 downloads
+*.zip
