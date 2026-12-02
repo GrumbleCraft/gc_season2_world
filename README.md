@@ -21,7 +21,7 @@
 - [armor_model_api-fabric-1.1.2+26.1.2.jar](https://raw.githubusercontent.com/GrumbleCraft/gc_season2_world/refs/heads/main/mods/armor_model_api-fabric-1.1.2+26.1.2.jar) (Custom Armor)
 
 #### Resource pack (highly recommended):
-[Download resource pack](https://raw.githubusercontent.com/GrumbleCraft/gc_season2_world/refs/heads/main/Grumblecraft%20Season%202%20Final%20Server%20Resource%20Pack.zip)
+[Download resource pack](https://raw.githubusercontent.com/GrumbleCraft/gc_season2_world/refs/heads/main/resourcepacks/Grumblecraft%20Season%202%20Final%20Server%20Resource%20Pack.zip)
 Make sure to install the resource pack into .minecraft/resourcepacks Then make sure to enable it in Options > Resource Packs
 
 ## Loading the game:
