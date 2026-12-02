@@ -1,4 +1,4 @@
-# GrumbleCraft Season 2 - world download.
+# GrumbleCraft Season 2 - world download
 
 ## Setup Instructions
 ### Option 1: Instance
